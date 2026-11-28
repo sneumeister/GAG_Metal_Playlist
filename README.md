@@ -1,6 +1,6 @@
-![GAG Metal Playlist](gag-metal-playlist-og-1200x630.jpg)
-
 # GAG Metal Playlist
+
+![GAG Metal Playlist](gag-metal-playlist-og-1200x630.jpg)
 
 Zuordnung von Folgen des Podcasts [Geschichten aus der Geschichte](https://www.geschichte.fm/) (GAG) zu historisch passenden Rock-/Metal-Songs.
 
