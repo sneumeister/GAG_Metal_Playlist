@@ -1105,6 +1105,37 @@
     ]
   },
   {
+    "id": "biermosl-blosn-das-wunder-von-altotting",
+    "band": "Biermösl Blosn",
+    "title": "Das Wunder von Altötting",
+    "entities": [
+      "Altötting",
+      "Wallfahrt",
+      "Wunder"
+    ],
+    "era": "1987",
+    "spotifyUrl": "https://open.spotify.com/track/01sCsiYIP09gO5Ve666ROt",
+    "youtubeUrl": "https://www.youtube.com/watch?v=lROG1QkJ3sU",
+    "bandcampUrl": null,
+    "sources": [
+      {
+        "type": "band",
+        "url": "https://open.spotify.com/track/01sCsiYIP09gO5Ve666ROt",
+        "note": "Spotify-Track (Album Freibank Bayern / Polt & Biermösl Blosn)"
+      },
+      {
+        "type": "lyrics",
+        "url": "https://www.lyrix.at/t/biermosl-blosn-das-wunder-von-altotting-ec8",
+        "note": "Songtext: Wallfahrt, Kerze, brennender Stadel, Versicherung, Kirche kauft Gründe"
+      },
+      {
+        "type": "secondary",
+        "url": "https://de.wikipedia.org/wiki/Bierm%C3%B6sl_Blosn",
+        "note": "Neue Volksmusik / Kabarett (Well-Brüder)"
+      }
+    ]
+  },
+  {
     "id": "black-flag-shed-reading-rattus-norvegicus",
     "band": "Black Flag",
     "title": "Shed Reading (Rattus Norvegicus)",
@@ -7012,6 +7043,33 @@
     ]
   },
   {
+    "id": "panopticon-come-all-ye-coal-miners",
+    "band": "Panopticon",
+    "title": "Come All Ye Coal Miners",
+    "entities": [
+      "Company Store",
+      "Kentucky",
+      "Kohlebergbau",
+      "Sarah Ogan Gunning"
+    ],
+    "era": "1936 / 2012",
+    "spotifyUrl": "https://open.spotify.com/track/4abZVfTVIKhVKazN3j6ROU",
+    "youtubeUrl": "https://www.youtube.com/watch?v=pF4FEvM2Y6E",
+    "bandcampUrl": "https://thetruepanopticon.bandcamp.com/track/come-all-ye-coal-miners",
+    "sources": [
+      {
+        "type": "bandcamp",
+        "url": "https://thetruepanopticon.bandcamp.com/track/come-all-ye-coal-miners",
+        "note": "Kentucky (2012); Cover Sarah Ogan Gunning"
+      },
+      {
+        "type": "lyrics",
+        "url": "https://politicalfolkmusic.org/blog/sarah-ogan-gunning/come-all-you-coal-miners/",
+        "note": "Original: Company Store / Coal Camp Kentucky"
+      }
+    ]
+  },
+  {
     "id": "panopticon-la-passione-de-sacco-and-vanzetti",
     "band": "Panopticon",
     "title": "La passione de Sacco & Vanzetti",
@@ -7039,6 +7097,34 @@
         "type": "secondary",
         "url": "https://www.youtube.com/watch?v=OfMzC2AHrr8",
         "note": "La passione de Sacco & Vanzetti"
+      }
+    ]
+  },
+  {
+    "id": "panopticon-which-side-are-you-on",
+    "band": "Panopticon",
+    "title": "Which Side Are You On?",
+    "entities": [
+      "Harlan County",
+      "Bloody Harlan",
+      "Florence Reece",
+      "Kohlebergbau",
+      "Union"
+    ],
+    "era": "1931 / 2012",
+    "spotifyUrl": "https://open.spotify.com/track/73G8FRpwrRm0rWzOGlSge9",
+    "youtubeUrl": "https://www.youtube.com/watch?v=JwIvn27PgsA",
+    "bandcampUrl": "https://thetruepanopticon.bandcamp.com/track/which-side-are-you-on",
+    "sources": [
+      {
+        "type": "bandcamp",
+        "url": "https://thetruepanopticon.bandcamp.com/track/which-side-are-you-on",
+        "note": "Kentucky (2012); Cover Florence Reece"
+      },
+      {
+        "type": "secondary",
+        "url": "https://www.facingsouth.org/2003/03/which-side-are-you-biography-protest-song",
+        "note": "Florence Reece / Bloody Harlan 1931"
       }
     ]
   },
@@ -13050,6 +13136,34 @@
     ]
   },
   {
+    "id": "turisas-a-portage-to-the-unknown",
+    "band": "Turisas",
+    "title": "A Portage to the Unknown",
+    "entities": [
+      "Waräger",
+      "Portage",
+      "Lovat",
+      "Holmgard",
+      "The Varangian Way"
+    ],
+    "era": "9.–11. Jh. / 2007",
+    "spotifyUrl": "https://open.spotify.com/track/2ojyzUmMNwbIRqD0hgYT3t",
+    "youtubeUrl": "https://www.youtube.com/watch?v=jpIIAffYstQ",
+    "bandcampUrl": "https://centurymedia.bandcamp.com/track/a-portage-to-the-unknown",
+    "sources": [
+      {
+        "type": "lyrics",
+        "url": "https://www.muzikum.eu/en/turisas/a-portage-to-the-unknown-lyrics",
+        "note": "The Varangian Way (2007); Lovat-Portage"
+      },
+      {
+        "type": "band",
+        "url": "https://web.archive.org/web/20070908193227/http:/www.turisas.com/news.html",
+        "note": "Band: fiktionale, historisch verankerte Warägerreise"
+      }
+    ]
+  },
+  {
     "id": "turisas-greek-fire",
     "band": "Turisas",
     "title": "Greek Fire",
@@ -13491,6 +13605,27 @@
         "type": "secondary",
         "url": "https://github.com/sneumeister/GAG_Metal_Playlist/pull/2",
         "note": "Vorschlag PR #2 (stormgrass / Hörer-Mails): Lola Montez und ihre öffentliche Inszenierung stehen in Song und Folge im Zentrum."
+      }
+    ]
+  },
+  {
+    "id": "volksmetal-o-zapft-is",
+    "band": "Volksmetal",
+    "title": "O'Zapft Is",
+    "entities": [
+      "Oktoberfest",
+      "Bayern",
+      "Bier"
+    ],
+    "era": "2012",
+    "spotifyUrl": "https://open.spotify.com/track/5FSzZwXB2ifkEF4piTJStl",
+    "youtubeUrl": "https://www.youtube.com/watch?v=lwK6yfJPHqA",
+    "bandcampUrl": null,
+    "sources": [
+      {
+        "type": "secondary",
+        "url": "https://www.oktoberfest.bayern/wiesn-hits/wiesn-hit-2012-ozapft-is-volksmetal-2453123.html",
+        "note": "Wiesn-Hit 2012; Album Volksmetal"
       }
     ]
   },
