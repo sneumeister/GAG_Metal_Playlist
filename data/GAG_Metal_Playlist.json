@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27 20:24:18 +0100",
+  "updatedAt": "2026-12-07 21:44:07 +0100",
   "entries": [
     {
       "episodeId": 1,
@@ -4791,6 +4791,28 @@
       "youtubeUrl": "https://www.youtube.com/watch?v=QPqchDH22Vw",
       "bandcampUrl": null,
       "matchedAt": "2026-10-13",
+      "curatedBy": "manual",
+      "genre": "OK"
+    },
+    {
+      "episodeId": 573,
+      "episodeTitle": "Scrip, Truck und der Company Store",
+      "episodeUrl": "https://gadg.fm/573",
+      "songId": "panopticon-black-sood-and-red-blood",
+      "band": "Panopticon",
+      "songTitle": "Black Soot and Red Blood",
+      "matchTier": "B",
+      "justification": "Folge = Scrip, Truck und Company Store / Company Towns in den Appalachen-Kohlegruben; Song = Bloody Harlan (Kentucky): Union-Ausstand, Hungerlöhne, black lungs, Samples aus Harlan County, USA — dieselbe Lebenswelt Appalachen-Kohle/Company-Town, Fokus Arbeitskampf statt Truck-Geld (Tier B).",
+      "sharedEntities": [
+        "Appalachen",
+        "Kohlebergbau",
+        "Kentucky",
+        "Company Town"
+      ],
+      "spotifyUrl": "https://open.spotify.com/track/28OQVEP47BO0iG8e6heo4P",
+      "youtubeUrl": "https://youtu.be/9WrlRYJjBwU",
+      "bandcampUrl": "https://thetruepanopticon.bandcamp.com/track/black-soot-and-red-blood",
+      "matchedAt": "2026-12-07",
       "curatedBy": "manual",
       "genre": "OK"
     },

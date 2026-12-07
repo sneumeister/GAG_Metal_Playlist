@@ -1,6 +1,6 @@
 # GAG Metal Playlist: Metal-Song trifft GAG-Folge
 
-<small>**Compile-Datum:** 2026-11-27 20:24:34 +0100<br>**JSON-Status:** 2026-11-27 20:24:18 +0100</small>
+<small>**Compile-Datum:** 2026-12-07 22:06:21 +0100<br>**JSON-Status:** 2026-12-07 21:44:07 +0100</small>
 
 Original-Projekt, Hinweise und Quellen auf [github.com/sneumeister/GAG_Metal_Playlist](https://github.com/sneumeister/GAG_Metal_Playlist).
 
@@ -241,6 +241,7 @@ Geprüfte Absagen (Stufe X): [GAG_Metal_rejected.md](GAG_Metal_rejected.md)
 | [572](https://gadg.fm/572) | Houdini und der Spiritismus | Dark Moor | Houdini's Great Escapade | B | [link](https://www.youtube.com/watch?v=OYfdXL7sKVI) | [link](https://open.spotify.com/track/3L0pYSbHp4pSwftUyRBkFK) | — |
 | [572](https://gadg.fm/572) | Houdini und der Spiritismus | The Burned Over | The Last Great Awakening | C | [link](https://www.youtube.com/watch?v=bfI0kjSX7zU) | [link](https://open.spotify.com/track/5SkZrSU9ba1yL9Y4wldWEn) | [link](https://theburnedover.bandcamp.com/album/the-last-great-awakening) |
 | [573](https://gadg.fm/573) | Scrip, Truck und der Company Store | Nina Hagen | 16 tons | A | [link](https://www.youtube.com/watch?v=_vKDiyo178E) | [link](https://open.spotify.com/track/6FMYNyvCFhVMxMnw3xJJKq) | [link](https://ninahagen.bandcamp.com/track/16-tons) |
+| [573](https://gadg.fm/573) | Scrip, Truck und der Company Store | Panopticon | Black Soot and Red Blood | B | [link](https://youtu.be/9WrlRYJjBwU) | [link](https://open.spotify.com/track/28OQVEP47BO0iG8e6heo4P) | [link](https://thetruepanopticon.bandcamp.com/track/black-soot-and-red-blood) |
 | [573](https://gadg.fm/573) | Scrip, Truck und der Company Store | Eric Burdon | Sixteen Tons | A | [link](https://www.youtube.com/watch?v=1IIittOtGZA) | [link](https://open.spotify.com/track/0vc7TZXsIDEewS9XLTwvry) | — |
 | [573](https://gadg.fm/573) | Scrip, Truck und der Company Store | Memento Mori | Sixteen Tons | A | [link](https://www.youtube.com/watch?v=wkhSwt5dUIs) | [link](https://open.spotify.com/track/41ohp3jJvzNwztKho8VI8F) | — |
 | [573](https://gadg.fm/573) | Scrip, Truck und der Company Store | Tuff | Sixteen Tons | A | [link](https://www.youtube.com/watch?v=sufrH2MNhHU) | [link](https://open.spotify.com/track/3hEqEzQg6KGMuzROEcELrL) | — |

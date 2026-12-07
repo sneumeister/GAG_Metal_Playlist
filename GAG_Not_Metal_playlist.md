@@ -1,6 +1,6 @@
 # GAG Not-Metal Playlist: thematischer Treffer, kein Rock/Metal
 
-<small>**Compile-Datum:** 2026-11-27 20:24:34 +0100<br>**JSON-Status:** 2026-11-25 18:42:24 +0100</small>
+<small>**Compile-Datum:** 2026-12-07 22:06:21 +0100<br>**JSON-Status:** 2026-12-07 22:06:18 +0100</small>
 
 Original-Projekt, Hinweise und Quellen auf [github.com/sneumeister/GAG_Metal_Playlist](https://github.com/sneumeister/GAG_Metal_Playlist).
 
@@ -72,7 +72,9 @@ Thematisch passende Paare, deren Stück **kein Rock/Metal** ist. Stufen A/B/C wi
 | [568](https://gadg.fm/568) | Suffragetten, eine Prinzessin und das Ende des Sikh-Reichs | The Morrisons | Emmeline (Deeds Not Words) | B | [link](https://www.youtube.com/watch?v=36zob0-R4-w) | [link](https://open.spotify.com/track/6Jfv4QvlwLvXfAm3Q9D1Bn) | [link](https://morrisons.bandcamp.com/track/emmeline-deeds-not-words-2) |
 | [572](https://gadg.fm/572) | Houdini und der Spiritismus | Kate Bush | Houdini | B | [link](https://www.youtube.com/watch?v=r9e_BzHSWpE) | [link](https://open.spotify.com/track/577q4grT3tMEPg1ElFlW5y) | — |
 | [572](https://gadg.fm/572) | Houdini und der Spiritismus | Terry Allen | Houdini Didn't Like The Spiritualists | A | [link](https://www.youtube.com/watch?v=g5zvQ3OqkLY) | [link](https://open.spotify.com/track/0gRuWSElMKzQAqA9YPCaja) | [link](https://terryallen.bandcamp.com/track/houdini-didnt-like-the-spiritualists) |
+| [573](https://gadg.fm/573) | Scrip, Truck und der Company Store | Panopticon | Come All Ye Coal Miners | A | [link](https://www.youtube.com/watch?v=pF4FEvM2Y6E) | [link](https://open.spotify.com/track/4abZVfTVIKhVKazN3j6ROU) | [link](https://thetruepanopticon.bandcamp.com/track/come-all-ye-coal-miners) |
 | [573](https://gadg.fm/573) | Scrip, Truck und der Company Store | Tennessee Ernie Ford | Sixteen Tons | A | [link](https://www.youtube.com/watch?v=B9j91-18Kb4) | [link](https://open.spotify.com/track/4KM77RUl2IKdXGhtOBbKIS) | — |
+| [573](https://gadg.fm/573) | Scrip, Truck und der Company Store | Panopticon | Which Side Are You On? | B | [link](https://www.youtube.com/watch?v=JwIvn27PgsA) | [link](https://open.spotify.com/track/73G8FRpwrRm0rWzOGlSge9) | [link](https://thetruepanopticon.bandcamp.com/track/which-side-are-you-on) |
 | [575](https://gadg.fm/575) | Hasekura Tsunenaga und die Keichō-Gesandtschaft | Noriko Kishi | Hasekura: Bonds Beyond the Seas and Time | A | [link](https://www.youtube.com/watch?v=yTEw9zh1-i8) | [link](https://open.spotify.com/track/6YXpv4L4bANU2NyU9vXcq1) | — |
 | [575](https://gadg.fm/575) | Hasekura Tsunenaga und die Keichō-Gesandtschaft | Rodrigo Rodriguez | The Road of Hasekura Tsunenaga | A | [link](https://www.youtube.com/watch?v=zDmNPlyGMwM) | [link](https://open.spotify.com/album/2NYAwx9x0Hbj968fvosIsL) | [link](https://rodrigorodriguezshakuhachi.bandcamp.com/album/the-road-of-hasekura-tsunenaga-music-for-shakuhachi-flute) |
 | [576](https://gadg.fm/576) | Die D'Arcy-Konzession und die Anfänge des Erdölzeitalters | Skinny Puppy | Hexonxonx | C | [link](https://www.youtube.com/watch?v=BnkjoD_FENc) | [link](https://open.spotify.com/track/03TZuTdOzy5fhbTn8AEpdb) | [link](https://skinnypuppy.bandcamp.com/track/hexonxonx) |
@@ -92,3 +94,4 @@ Thematisch passende Paare, deren Stück **kein Rock/Metal** ist. Stufen A/B/C wi
 | [583](https://gadg.fm/583) | Eine explosive Folge | Isabelle Engman | Dynamite | A | [link](https://www.youtube.com/watch?v=XDGw1ITnPL8) | [link](https://open.spotify.com/track/5HO4CMsnS2FugXZj9Qea43) | — |
 | [583](https://gadg.fm/583) | Eine explosive Folge | Ekene Music | Peace & Dynamite | B | [link](https://www.youtube.com/watch?v=11b_rv_7gdI) | [link](https://open.spotify.com/track/0UQsklzpuqcA4SxK3GWQq0) | — |
 | [583](https://gadg.fm/583) | Eine explosive Folge | LoreTrack | The Powder and the Prize | A | [link](https://www.youtube.com/watch?v=MO0Zw7jhpDA) | — | — |
+| [584](https://gadg.fm/584) | Wunderbücher | Biermösl Blosn | Das Wunder von Altötting | C | [link](https://www.youtube.com/watch?v=lROG1QkJ3sU) | [link](https://open.spotify.com/track/01sCsiYIP09gO5Ve666ROt) | — |

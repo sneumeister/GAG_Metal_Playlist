@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27 18:20:49 +0100",
+  "updatedAt": "2026-12-07 21:57:35 +0100",
   "entries": [
     {
       "episodeId": 4,
@@ -849,6 +849,13 @@
       "rejectedBy": "manual"
     },
     {
+      "episodeId": 556,
+      "songId": "turisas-a-portage-to-the-unknown",
+      "reason": "Folge = Galeas per Montes (Venedig zieht Galeeren 1439 über die Berge zum Gardasee, Entsatz Brescias); Song = Waräger-Portage an der Lovat auf dem Weg nach Miklagard — nur loses Motiv „Schiffe über Land“, kein gemeinsamer Ort, keine gemeinsame Zeit, kein gemeinsamer Feldzug (Tier X).",
+      "rejectedAt": "2026-12-07",
+      "rejectedBy": "manual"
+    },
+    {
       "episodeId": 557,
       "songId": "iron-maiden-stranger-in-a-strange-land",
       "reason": "Folge = Ada Blackjack auf Wrangel Island; Song = erfrorener Arktis-Forscher (Franklin/Torrington-Motiv) — nur Arktis, andere Person und Situation (Tier X).",
@@ -958,6 +965,13 @@
       "songId": "the-burned-over-the-last-great-awakening",
       "reason": "Folge = Scrip, Truck und Company Store in den Appalachen; Song = Spiritualismus / Séance — nur USA-Anklang, kein gemeinsamer Stoff (Tier X).",
       "rejectedAt": "2026-10-11",
+      "rejectedBy": "manual"
+    },
+    {
+      "episodeId": 574,
+      "songId": "volksmetal-o-zapft-is",
+      "reason": "Folge = Erfindung von Dirndl/Lederhose und Trachtenbewegung (Vogl 1883, Miesbach/Bayrischzell); Song = Wiesn-Partyhymne „O'Zapft Is“ (Bier anzapfen) — nur loses Bayern-/Brauchtum-Image, kein gemeinsamer Stoff zu Tracht oder Erfindungsgeschichte (Tier X).",
+      "rejectedAt": "2026-12-07",
       "rejectedBy": "manual"
     },
     {

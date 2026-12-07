@@ -1,6 +1,6 @@
 # GAG Metal Rejects: Geprüfte Absagen (Stufe X)
 
-<small>**Compile-Datum:** 2026-11-27 20:24:34 +0100<br>**JSON-Status:** 2026-11-27 18:20:49 +0100</small>
+<small>**Compile-Datum:** 2026-12-07 22:06:21 +0100<br>**JSON-Status:** 2026-12-07 21:57:35 +0100</small>
 
 Original-Projekt, Hinweise und Quellen auf [github.com/sneumeister/GAG_Metal_Playlist](https://github.com/sneumeister/GAG_Metal_Playlist).
 
@@ -136,6 +136,7 @@ Thematische Treffer ohne Rock/Metal stehen in der Not-Metal-Playlist, nicht hier
 | [552](https://gadg.fm/552) | Gráinne Ní Mháill und die Geburt eines Mythos | Savatage | Complaint in the System (Veronica Guerin) | X | [link](https://www.youtube.com/watch?v=xQD3bjGCCb0) | [link](https://open.spotify.com/track/2xctlWwBwkswT3smL1Gr3e) | — |
 | [553](https://gadg.fm/553) | Das erste private Raumfahrtunternehmen der Welt | Lorimer Burst | The Flight of Ham (Part I - Hero) | X | [link](https://www.youtube.com/watch?v=cw0fl3AFsLU) | [link](https://open.spotify.com/track/6ACo3sLnbEU2s0Ng6Tyd7U) | [link](https://lorimerburst.bandcamp.com/track/the-flight-of-ham-part-i-hero) |
 | [555](https://gadg.fm/555) | Wetterschießen und Regenmachen | Nocturnus | Climate Controller | X | [link](https://www.youtube.com/watch?v=JmNZwjSZl1s) | [link](https://open.spotify.com/track/0QOxeiPiVep0vNZisCbDX9) | [link](https://nocturnus.bandcamp.com/track/climate-controller) |
+| [556](https://gadg.fm/556) | Galeas per Montes | Turisas | A Portage to the Unknown | X | [link](https://www.youtube.com/watch?v=jpIIAffYstQ) | [link](https://open.spotify.com/track/2ojyzUmMNwbIRqD0hgYT3t) | [link](https://centurymedia.bandcamp.com/track/a-portage-to-the-unknown) |
 | [556](https://gadg.fm/556) | Galeas per Montes | Saxon | Kubla Khan And The Merchant Of Venice | X | [link](https://www.youtube.com/watch?v=M0507xZKbAA) | [link](https://open.spotify.com/track/4TPjkOcTrlsWXZ5ujUUFs8) | — |
 | [557](https://gadg.fm/557) | HB06 – Ada Blackjack, einsame Heldin der Arktis & Inselverzwergung im Dinosaurierland und albanische Abenteuer | Iron Maiden | Stranger in a Strange Land | X | [link](https://www.youtube.com/watch?v=UJsl-bB7lmk) | [link](https://open.spotify.com/track/3kcRddAVbPXbud1S1irLk2) | — |
 | [559](https://gadg.fm/559) | Vergil oder Wie ein Epos entsteht | Stormlord | Mare Nostrum | X | [link](https://www.youtube.com/watch?v=QTipuwebN_c) | [link](https://open.spotify.com/track/5FV4IP88g2V54zElWAvoAG) | [link](https://stormlord.bandcamp.com/album/mare-nostrum) |
@@ -153,6 +154,7 @@ Thematische Treffer ohne Rock/Metal stehen in der Not-Metal-Playlist, nicht hier
 | [571](https://gadg.fm/571) | Die Katastrophe von Kamarina und die erste Flotte Roms | Stormlord | Mare Nostrum | X | [link](https://www.youtube.com/watch?v=QTipuwebN_c) | [link](https://open.spotify.com/track/5FV4IP88g2V54zElWAvoAG) | [link](https://stormlord.bandcamp.com/album/mare-nostrum) |
 | [571](https://gadg.fm/571) | Die Katastrophe von Kamarina und die erste Flotte Roms | Warkings | Spartacus | X | [link](https://www.youtube.com/watch?v=RAqzE1TWzvk) | [link](https://open.spotify.com/track/2fE9QJUPu6QFJpZGyB2HNg) | [link](https://warkings.bandcamp.com/track/spartacus) |
 | [573](https://gadg.fm/573) | Scrip, Truck und der Company Store | The Burned Over | The Last Great Awakening | X | [link](https://www.youtube.com/watch?v=bfI0kjSX7zU) | [link](https://open.spotify.com/track/5SkZrSU9ba1yL9Y4wldWEn) | [link](https://theburnedover.bandcamp.com/album/the-last-great-awakening) |
+| [574](https://gadg.fm/574) | Dirndl und Lederhosen | Volksmetal | O'Zapft Is | X | [link](https://www.youtube.com/watch?v=lwK6yfJPHqA) | [link](https://open.spotify.com/track/5FSzZwXB2ifkEF4piTJStl) | — |
 | [575](https://gadg.fm/575) | Hasekura Tsunenaga und die Keichō-Gesandtschaft | Sabaton | Shiroyama | X | [link](https://www.youtube.com/watch?v=oKW6gLLmxDQ) | [link](https://open.spotify.com/track/2aL4Dr516WsEswstjfnyYr) | [link](https://sabaton.bandcamp.com/track/shiroyama-2) |
 | [575](https://gadg.fm/575) | Hasekura Tsunenaga und die Keichō-Gesandtschaft | Nightstryke | The Story of the Forty Seven Ronin | X | [link](https://www.youtube.com/watch?v=RX-tdo2q-DQ) | [link](https://open.spotify.com/track/2EDiZjsGBosF5sRNb56nG0) | [link](https://nightstryke.bandcamp.com/track/the-story-of-the-forty-seven-ronin) |
 | [576](https://gadg.fm/576) | Die D'Arcy-Konzession und die Anfänge des Erdölzeitalters | Architects | Black Blood | X | [link](https://www.youtube.com/watch?v=6wYVvjzTCzw) | — | [link](https://architects.bandcamp.com/track/black-blood-bonus-track) |
