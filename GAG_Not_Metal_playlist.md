@@ -1,6 +1,6 @@
 # GAG Not-Metal Playlist: thematischer Treffer, kein Rock/Metal
 
-<small>**Compile-Datum:** 2026-12-08 19:10:00 +0100<br>**JSON-Status:** 2026-12-07 22:06:18 +0100</small>
+<small>**Compile-Datum:** 2026-12-08 21:34:02 +0100<br>**JSON-Status:** 2026-12-07 22:06:18 +0100</small>
 
 Original-Projekt, Hinweise und Quellen auf [github.com/sneumeister/GAG_Metal_Playlist](https://github.com/sneumeister/GAG_Metal_Playlist).
 

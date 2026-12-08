@@ -1,6 +1,6 @@
 # GAG Metal Playlist: Metal-Song trifft GAG-Folge
 
-<small>**Compile-Datum:** 2026-12-08 19:10:00 +0100<br>**JSON-Status:** 2026-12-08 19:10:00 +0100</small>
+<small>**Compile-Datum:** 2026-12-08 21:34:02 +0100<br>**JSON-Status:** 2026-12-08 21:34:02 +0100</small>
 
 Original-Projekt, Hinweise und Quellen auf [github.com/sneumeister/GAG_Metal_Playlist](https://github.com/sneumeister/GAG_Metal_Playlist).
 
@@ -143,6 +143,7 @@ Geprüfte Absagen (Stufe X): [GAG_Metal_rejected.md](GAG_Metal_rejected.md)
 | [397](https://gadg.fm/397) | Hy Brasil | Waylander | Hy Brasil (Isle of Mists) | A | [link](https://www.youtube.com/watch?v=vVd8E4gb5Dk) | [link](https://open.spotify.com/track/2CZRyfTjSf2iBYs4qssl8w) | — |
 | [399](https://gadg.fm/399) | John Brown und sein gescheiterter Sklavenaufstand | Rancid | Meteor of War | A | [link](https://www.youtube.com/watch?v=pRVm4urQaGc) | [link](https://open.spotify.com/track/3ZrS67ZNgMPgLhuyhmJJN2) | — |
 | [403](https://gadg.fm/403) | Maxentius – Der letzte Kaiser in Rom | Goat of Mendes | Curse of Constantine | A | — | [link](https://goatofmendesgermany.bandcamp.com/track/curse-of-constantine) | [link](https://goatofmendesgermany.bandcamp.com/track/curse-of-constantine) |
+| [403](https://gadg.fm/403) | Maxentius – Der letzte Kaiser in Rom | Civil War | Rome Is Falling | B | [link](https://www.youtube.com/watch?v=7IprP2Bdq4s) | [link](https://open.spotify.com/track/6oYAAgSsy3A5167QZl6Zb5) | [link](https://bandcivilwar.bandcamp.com/track/rome-is-falling-2) |
 | [420](https://gadg.fm/420) | Harry Anslinger und der erste "War on Drugs" | Six Feet Under | 4:20 | C | [link](https://www.youtube.com/watch?v=rC31wCvTOao) | [link](https://open.spotify.com/track/6UmWV3FtTx3cECgqMsIKcf) | [link](https://sixfeetunder.bandcamp.com/track/4-20-2) |
 | [423](https://gadg.fm/423) | Der Sohn Gottes Hong Xiuquan und sein Aufstand gegen das imperiale China | Ripped to Shreds | God Worshipping Society | A | [link](https://www.youtube.com/watch?v=JRCyajC0khQ) | [link](https://open.spotify.com/track/1qVx7pjaXqXC7PKPKPzCpb) | [link](https://rippedtoshredsdeathmetal.bandcamp.com/track/god-worshipping-society) |
 | [427](https://gadg.fm/427) | Das Große Erdbeben von Lissabon | Moonspell | 1 de Novembro | A | [link](https://www.youtube.com/watch?v=vh3Mvd9NGwQ) | [link](https://open.spotify.com/track/7BNlY7buAtaFvqhXKs6uGV) | [link](https://moonspell.bandcamp.com/track/1-de-novembro) |

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 19:10:00 +0100",
+  "updatedAt": "2026-12-08 21:34:02 +0100",
   "entries": [
     {
       "episodeId": 1,
@@ -2631,6 +2631,27 @@
       "youtubeUrl": "https://www.youtube.com/watch?v=pRVm4urQaGc",
       "bandcampUrl": null,
       "matchedAt": "2026-09-28",
+      "curatedBy": "manual",
+      "genre": "OK"
+    },
+    {
+      "episodeId": 403,
+      "episodeTitle": "Maxentius – Der letzte Kaiser in Rom",
+      "episodeUrl": "https://gadg.fm/403",
+      "songId": "civil-war-rome-is-falling",
+      "band": "Civil War",
+      "songTitle": "Rome Is Falling",
+      "matchTier": "B",
+      "justification": "Folge = Maxentius, Tetrarchie und Niederlage an der Milvischen Brücke 312; Song = Abschiedsbrief vor der Schlacht mit Himmelszeichen („rainbow“), „new believer“ und Caesar-Anruf — derselbe Rahmen Konstantin/312, Fokus Bekehrung/Soldatenbrief statt Maxentius-Biografie (Tier B).",
+      "sharedEntities": [
+        "Milvische Brücke",
+        "Konstantin der Große",
+        "312"
+      ],
+      "spotifyUrl": "https://open.spotify.com/track/6oYAAgSsy3A5167QZl6Zb5",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7IprP2Bdq4s",
+      "bandcampUrl": "https://bandcivilwar.bandcamp.com/track/rome-is-falling-2",
+      "matchedAt": "2026-12-08",
       "curatedBy": "manual",
       "genre": "OK"
     },
