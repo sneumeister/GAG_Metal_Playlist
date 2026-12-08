@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 21:44:07 +0100",
+  "updatedAt": "2026-12-08 19:10:00 +0100",
   "entries": [
     {
       "episodeId": 1,
@@ -1500,6 +1500,26 @@
       "episodeId": 229,
       "episodeTitle": "Elisabeth Báthory, die (angebliche) Blutgräfin",
       "episodeUrl": "https://gadg.fm/229",
+      "songId": "bathory-woman-of-dark-desires",
+      "band": "Bathory",
+      "songTitle": "Woman of Dark Desires",
+      "matchTier": "A",
+      "justification": "Folge = Elisabeth Báthory / (angebliche) Blutgräfin, Vorwürfe, Haft und Nachleben; Song = Quorthon-Porträt der Gräfin (Blutbad-Jugendmythos, namentlich „Elizabeth Bathory“, Einkerkerung/Tod) — derselbe Kern (Tier A).",
+      "sharedEntities": [
+        "Elisabeth Báthory",
+        "Blutgräfin"
+      ],
+      "spotifyUrl": "https://open.spotify.com/track/4Sl8AynZHgAtdVFyf75lPD",
+      "youtubeUrl": "https://www.youtube.com/watch?v=uryRdqFdvhw",
+      "bandcampUrl": null,
+      "matchedAt": "2026-12-08",
+      "curatedBy": "manual",
+      "genre": "OK"
+    },
+    {
+      "episodeId": 229,
+      "episodeTitle": "Elisabeth Báthory, die (angebliche) Blutgräfin",
+      "episodeUrl": "https://gadg.fm/229",
       "songId": "kamelot-elizabeth",
       "band": "Kamelot",
       "songTitle": "Elizabeth (Parts I–III)",
@@ -1611,6 +1631,28 @@
       "youtubeUrl": "https://www.youtube.com/watch?v=RX-tdo2q-DQ",
       "bandcampUrl": "https://nightstryke.bandcamp.com/track/the-story-of-the-forty-seven-ronin",
       "matchedAt": "2026-09-28",
+      "curatedBy": "manual",
+      "genre": "OK"
+    },
+    {
+      "episodeId": 265,
+      "episodeTitle": "Syphilis und die Tuskegee-Syphilis-Studie",
+      "episodeUrl": "https://gadg.fm/265",
+      "songId": "zeal-ardor-tuskegee",
+      "band": "Zeal & Ardor",
+      "songTitle": "Tuskegee",
+      "matchTier": "A",
+      "justification": "Folge = Syphilis-Geschichte und Tuskegee-Syphilis-Studie 1932–1972; Song = Protest aus Sicht der Betroffenen („bad blood“, Arzt/Placebo, „helping hands aren't at your aid“) — derselbe Kern (Tier A).",
+      "sharedEntities": [
+        "Tuskegee",
+        "Syphilis",
+        "bad blood",
+        "Tuskegee-Syphilis-Studie"
+      ],
+      "spotifyUrl": "https://open.spotify.com/track/13PTeyolTtFkGCPTemACw3",
+      "youtubeUrl": "https://www.youtube.com/watch?v=TdAWWGswN0M",
+      "bandcampUrl": "https://zealandardor.bandcamp.com/track/tuskegee",
+      "matchedAt": "2026-12-08",
       "curatedBy": "manual",
       "genre": "OK"
     },
