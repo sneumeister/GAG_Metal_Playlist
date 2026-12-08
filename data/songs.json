@@ -1476,6 +1476,38 @@
     ]
   },
   {
+    "id": "civil-war-rome-is-falling",
+    "band": "Civil War",
+    "title": "Rome Is Falling",
+    "entities": [
+      "Milvische Brücke",
+      "Konstantin der Große",
+      "312",
+      "Caesar"
+    ],
+    "era": "312 / 2012",
+    "spotifyUrl": "https://open.spotify.com/track/6oYAAgSsy3A5167QZl6Zb5",
+    "youtubeUrl": "https://www.youtube.com/watch?v=7IprP2Bdq4s",
+    "bandcampUrl": "https://bandcivilwar.bandcamp.com/track/rome-is-falling-2",
+    "sources": [
+      {
+        "type": "bandcamp",
+        "url": "https://bandcivilwar.bandcamp.com/track/rome-is-falling-2",
+        "note": "Civil War EP / Killer Angels; 2012"
+      },
+      {
+        "type": "lyrics",
+        "url": "https://www.songtexte.com/songtext/civil-war/rome-is-falling-43a513d3.html",
+        "note": "rainbow / new believer / Hail the Caesar / Rome is falling"
+      },
+      {
+        "type": "secondary",
+        "url": "https://www.reddit.com/r/sabaton/comments/o6b7hd/civil_war_what_is_the_meaning_of_rome_is_falling/",
+        "note": "Fan-Lesart: Milvische Brücke / Konstantin-Vision"
+      }
+    ]
+  },
+  {
     "id": "civil-war-tears-from-the-north",
     "band": "Civil War",
     "title": "Tears From The North",
