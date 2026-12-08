@@ -1028,6 +1028,37 @@
     ]
   },
   {
+    "id": "bathory-woman-of-dark-desires",
+    "band": "Bathory",
+    "title": "Woman of Dark Desires",
+    "entities": [
+      "Elisabeth Báthory",
+      "Blutgräfin",
+      "Elizabeth Bathory"
+    ],
+    "era": "1610 / 1987",
+    "spotifyUrl": "https://open.spotify.com/track/4Sl8AynZHgAtdVFyf75lPD",
+    "youtubeUrl": "https://www.youtube.com/watch?v=uryRdqFdvhw",
+    "bandcampUrl": null,
+    "sources": [
+      {
+        "type": "lyrics",
+        "url": "https://www.songlyrics.com/bathory/woman-of-dark-desires-lyrics/",
+        "note": "Elizabeth Bathory; Blutbad/ewige Jugend; Einkerkerung/Tod"
+      },
+      {
+        "type": "secondary",
+        "url": "https://en.wikipedia.org/wiki/Under_the_Sign_of_the_Black_Mark",
+        "note": "Album 1987; Tribute an Band-Namensgeberin Elizabeth Báthory"
+      },
+      {
+        "type": "secondary",
+        "url": "https://www.youtube.com/watch?v=uryRdqFdvhw",
+        "note": "Official Bathory YouTube / Black Mark"
+      }
+    ]
+  },
+  {
     "id": "battle-symphony-the-fall-of-the-queen-of-cities",
     "band": "Battle Symphony",
     "title": "The Fall of the Queen of Cities",
@@ -14247,6 +14278,38 @@
         "type": "interview",
         "url": "https://metalinjection.net/new-music/zao-tells-the-tale-of-disappeared-settlers-in-new-song-croatoan",
         "note": "Band: Roanoke Lost Colony inspiration; Weyandt: vehicle for dissociation"
+      }
+    ]
+  },
+  {
+    "id": "zeal-ardor-tuskegee",
+    "band": "Zeal & Ardor",
+    "title": "Tuskegee",
+    "entities": [
+      "Tuskegee",
+      "Syphilis",
+      "bad blood",
+      "Tuskegee-Syphilis-Studie"
+    ],
+    "era": "1932–1972 / 2020",
+    "spotifyUrl": "https://open.spotify.com/track/13PTeyolTtFkGCPTemACw3",
+    "youtubeUrl": "https://www.youtube.com/watch?v=TdAWWGswN0M",
+    "bandcampUrl": "https://zealandardor.bandcamp.com/track/tuskegee",
+    "sources": [
+      {
+        "type": "bandcamp",
+        "url": "https://zealandardor.bandcamp.com/track/tuskegee",
+        "note": "Wake of a Nation (EP), 2020"
+      },
+      {
+        "type": "lyrics",
+        "url": "https://genius.com/Zeal-and-ardor-tuskegee-lyrics",
+        "note": "bad blood / Tuskegee / doctor / helping hands"
+      },
+      {
+        "type": "interview",
+        "url": "https://music.apple.com/us/album/wake-of-a-nation-ep/1534176605",
+        "note": "Gagneux: Syphilis-Experimente an Black men; anger track der EP"
       }
     ]
   },

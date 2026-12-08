@@ -1,6 +1,6 @@
 # GAG Metal Playlist: Metal-Song trifft GAG-Folge
 
-<small>**Compile-Datum:** 2026-12-07 22:06:21 +0100<br>**JSON-Status:** 2026-12-07 21:44:07 +0100</small>
+<small>**Compile-Datum:** 2026-12-08 19:10:00 +0100<br>**JSON-Status:** 2026-12-08 19:10:00 +0100</small>
 
 Original-Projekt, Hinweise und Quellen auf [github.com/sneumeister/GAG_Metal_Playlist](https://github.com/sneumeister/GAG_Metal_Playlist).
 
@@ -91,8 +91,10 @@ Geprüfte Absagen (Stufe X): [GAG_Metal_rejected.md](GAG_Metal_rejected.md)
 | [229](https://gadg.fm/229) | Elisabeth Báthory, die (angebliche) Blutgräfin | Venom | Countess Bathory | A | [link](https://www.youtube.com/watch?v=MbldM7JEIeE) | [link](https://open.spotify.com/track/3Bu4LRSbwRUwiV5SfkyPm5) | — |
 | [229](https://gadg.fm/229) | Elisabeth Báthory, die (angebliche) Blutgräfin | Kamelot | Elizabeth (Parts I–III) | A | [link](https://www.youtube.com/watch?v=ecvHBLadaxM) | [link](https://open.spotify.com/track/3JkWwGgpvaoxeCpzWQjgsD) | — |
 | [229](https://gadg.fm/229) | Elisabeth Báthory, die (angebliche) Blutgräfin | Serenity | Wings of Madness | A | [link](https://www.youtube.com/watch?v=k2QH9L42OY0) | [link](https://open.spotify.com/track/25jebiHBy40ELlgRNVO1QZ) | [link](https://serenityaustria.bandcamp.com/album/war-of-ages) |
+| [229](https://gadg.fm/229) | Elisabeth Báthory, die (angebliche) Blutgräfin | Bathory | Woman of Dark Desires | A | [link](https://www.youtube.com/watch?v=uryRdqFdvhw) | [link](https://open.spotify.com/track/4Sl8AynZHgAtdVFyf75lPD) | — |
 | [241](https://gadg.fm/241) | General Königsmarck und der größte Kunstraub aller Zeiten | Sabaton | 1648 | B | [link](https://www.youtube.com/watch?v=NpVvM-PtEac) | [link](https://open.spotify.com/track/02QVJ3jRCQ1S4UmO2HPi19) | — |
 | [255](https://gadg.fm/255) | Die 47 Ronin | Nightstryke | The Story of the Forty Seven Ronin | A | [link](https://www.youtube.com/watch?v=RX-tdo2q-DQ) | [link](https://open.spotify.com/track/2EDiZjsGBosF5sRNb56nG0) | [link](https://nightstryke.bandcamp.com/track/the-story-of-the-forty-seven-ronin) |
+| [265](https://gadg.fm/265) | Syphilis und die Tuskegee-Syphilis-Studie | Zeal & Ardor | Tuskegee | A | [link](https://www.youtube.com/watch?v=TdAWWGswN0M) | [link](https://open.spotify.com/track/13PTeyolTtFkGCPTemACw3) | [link](https://zealandardor.bandcamp.com/track/tuskegee) |
 | [266](https://gadg.fm/266) | Die Schlacht von Azincourt | Scimitar | Knights Collapse | A | [link](https://www.youtube.com/watch?v=Q-Weoj3Zc7A) | [link](https://open.spotify.com/track/6PFPKNxcMTRpRgQa1XDyao) | [link](https://scimitar.bandcamp.com/track/knights-collapse) |
 | [266](https://gadg.fm/266) | Die Schlacht von Azincourt | Skelator | Victory (Henry V) | B | [link](https://www.youtube.com/watch?v=OW0U92r63Jc) | [link](https://open.spotify.com/track/0OUv74ZmucLTloTVemyrA7) | [link](https://trueskelator.bandcamp.com/track/victory-henry-v) |
 | [267](https://gadg.fm/267) | Die Leichensynode von 897 | Fvneral Fvkk | Leichensynode | A | [link](https://www.youtube.com/watch?v=vYSDBBdCANk) | [link](https://open.spotify.com/track/1unJf3MyPdfkUyh6LGAZ74) | [link](https://dyingvictimsproductions.bandcamp.com/album/indecent-idols) |
