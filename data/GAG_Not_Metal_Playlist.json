@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 22:06:18 +0100",
+  "updatedAt": "2026-12-09 20:01:30 +0100",
   "entries": [
     {
       "episodeId": 1,
@@ -1230,6 +1230,38 @@
       "youtubeUrl": "https://www.youtube.com/watch?v=lROG1QkJ3sU",
       "bandcampUrl": null,
       "matchedAt": "2026-12-07",
+      "curatedBy": "manual",
+      "genre": "NG"
+    },
+    {
+      "episodeId": 585,
+      "episodeTitle": "Regentin, Witwe und Diplomatin im Zentrum der Macht",
+      "episodeUrl": "https://gadg.fm/585",
+      "songId": "ange-moi-le-maudit",
+      "band": "Ange",
+      "songTitle": "Moi le Maudit",
+      "matchTier": "C",
+      "justification": "Folge = Margarete von Österreich und Verstoßung durch Karl VIII.; Song = Karl-VIII.-Selbstporträt als „maudit“/König der Narren (Italienzüge, Ansprache an Anne) — dieselbe Person der Vorgeschichte, ohne Verstoßungs-/Eheplot (bei Metal wäre Tier C). Genre = französischer Progressive Rock / Rock-Opera, kein Rock/Metal (Tier X).",
+      "spotifyUrl": null,
+      "youtubeUrl": "https://www.youtube.com/watch?v=77ff0YeDr-0",
+      "bandcampUrl": null,
+      "matchedAt": "2026-12-09",
+      "curatedBy": "manual",
+      "genre": "NG"
+    },
+    {
+      "episodeId": 585,
+      "episodeTitle": "Regentin, Witwe und Diplomatin im Zentrum der Macht",
+      "episodeUrl": "https://gadg.fm/585",
+      "songId": "fairport-convention-duchess-anne",
+      "band": "Fairport Convention",
+      "songTitle": "Duchess Anne",
+      "matchTier": "B",
+      "justification": "Folge = Margarete von Österreich und Verstoßung durch Karl VIII. zugunsten Anne de Bretagnes; Song = Anne von Bretagne im Kampf gegen den König von Frankreich („La Bretagne will be saved“) — derselbe Bretagne-/Frankreich-Konflikt als Auslöser der Verstoßung, Fokus Annes Widerstand statt Margaretes Biographie (bei Metal wäre Tier B). Genre = British Folk-Rock / Celtic Rock Opera, kein Rock/Metal (Tier X).",
+      "spotifyUrl": "https://open.spotify.com/track/0NnYI7HUZAoZK7JLLrqIw3",
+      "youtubeUrl": "https://www.youtube.com/watch?v=CcnToqiRTsc",
+      "bandcampUrl": null,
+      "matchedAt": "2026-12-09",
       "curatedBy": "manual",
       "genre": "NG"
     }

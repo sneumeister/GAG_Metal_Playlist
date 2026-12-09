@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 21:34:02 +0100",
+  "updatedAt": "2026-12-09 19:49:03 +0100",
   "entries": [
     {
       "episodeId": 1,
@@ -5710,6 +5710,27 @@
       "youtubeUrl": "https://www.youtube.com/watch?v=5PkyR7lqmgU",
       "bandcampUrl": "https://riketblacklion.bandcamp.com/track/1868-sommar-vid-vinterviken-2",
       "matchedAt": "2026-11-25",
+      "curatedBy": "manual",
+      "genre": "OK"
+    },
+    {
+      "episodeId": 585,
+      "episodeTitle": "Regentin, Witwe und Diplomatin im Zentrum der Macht",
+      "episodeUrl": "https://gadg.fm/585",
+      "songId": "serenity-my-farewell",
+      "band": "Serenity",
+      "songTitle": "My Farewell",
+      "matchTier": "B",
+      "justification": "Folge = Margarete von Österreich (Leben, Ehen, Regentschaft; Vorgeschichte: Waise nach Tod der Mutter Maria von Burgund 1482); Song = Maximilians Abschied von Maria von Burgund — gemeinsamer Habsburg-Burgund-Rahmen und Todesereignis der Mutter, Fokus Maximilians Trauer statt Margaretes Biographie (Tier B).",
+      "sharedEntities": [
+        "Maria von Burgund",
+        "Maximilian I.",
+        "Burgundische Niederlande"
+      ],
+      "spotifyUrl": "https://open.spotify.com/track/2TgOpXTmkxOF60jJFtHFVu",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-fLWnh6y9-A",
+      "bandcampUrl": "https://serenityaustria.bandcamp.com/track/my-farewell",
+      "matchedAt": "2026-12-09",
       "curatedBy": "manual",
       "genre": "OK"
     }
