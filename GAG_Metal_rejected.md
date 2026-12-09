@@ -1,6 +1,6 @@
 # GAG Metal Rejects: Geprüfte Absagen (Stufe X)
 
-<small>**Compile-Datum:** 2026-12-08 21:34:02 +0100<br>**JSON-Status:** 2026-12-07 21:57:35 +0100</small>
+<small>**Compile-Datum:** 2026-12-09 20:01:30 +0100<br>**JSON-Status:** 2026-12-07 21:57:35 +0100</small>
 
 Original-Projekt, Hinweise und Quellen auf [github.com/sneumeister/GAG_Metal_Playlist](https://github.com/sneumeister/GAG_Metal_Playlist).
 

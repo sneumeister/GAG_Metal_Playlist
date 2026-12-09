@@ -1,6 +1,6 @@
 # GAG Not-Metal Playlist: thematischer Treffer, kein Rock/Metal
 
-<small>**Compile-Datum:** 2026-12-08 21:34:02 +0100<br>**JSON-Status:** 2026-12-07 22:06:18 +0100</small>
+<small>**Compile-Datum:** 2026-12-09 20:01:30 +0100<br>**JSON-Status:** 2026-12-09 20:01:30 +0100</small>
 
 Original-Projekt, Hinweise und Quellen auf [github.com/sneumeister/GAG_Metal_Playlist](https://github.com/sneumeister/GAG_Metal_Playlist).
 
@@ -95,3 +95,5 @@ Thematisch passende Paare, deren Stück **kein Rock/Metal** ist. Stufen A/B/C wi
 | [583](https://gadg.fm/583) | Eine explosive Folge | Ekene Music | Peace & Dynamite | B | [link](https://www.youtube.com/watch?v=11b_rv_7gdI) | [link](https://open.spotify.com/track/0UQsklzpuqcA4SxK3GWQq0) | — |
 | [583](https://gadg.fm/583) | Eine explosive Folge | LoreTrack | The Powder and the Prize | A | [link](https://www.youtube.com/watch?v=MO0Zw7jhpDA) | — | — |
 | [584](https://gadg.fm/584) | Wunderbücher | Biermösl Blosn | Das Wunder von Altötting | C | [link](https://www.youtube.com/watch?v=lROG1QkJ3sU) | [link](https://open.spotify.com/track/01sCsiYIP09gO5Ve666ROt) | — |
+| [585](https://gadg.fm/585) | Regentin, Witwe und Diplomatin im Zentrum der Macht | Fairport Convention | Duchess Anne | B | [link](https://www.youtube.com/watch?v=CcnToqiRTsc) | [link](https://open.spotify.com/track/0NnYI7HUZAoZK7JLLrqIw3) | — |
+| [585](https://gadg.fm/585) | Regentin, Witwe und Diplomatin im Zentrum der Macht | Ange | Moi le Maudit | C | [link](https://www.youtube.com/watch?v=77ff0YeDr-0) | — | — |
