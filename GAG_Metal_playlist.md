@@ -1,6 +1,6 @@
 # GAG Metal Playlist: Metal-Song trifft GAG-Folge
 
-<small>**Compile-Datum:** 2026-12-09 20:01:30 +0100<br>**JSON-Status:** 2026-12-09 19:49:03 +0100</small>
+<small>**Compile-Datum:** 2026-12-09 20:26:56 +0100<br>**JSON-Status:** 2026-12-09 20:26:56 +0100</small>
 
 Original-Projekt, Hinweise und Quellen auf [github.com/sneumeister/GAG_Metal_Playlist](https://github.com/sneumeister/GAG_Metal_Playlist).
 
@@ -289,4 +289,4 @@ Geprüfte Absagen (Stufe X): [GAG_Metal_rejected.md](GAG_Metal_rejected.md)
 | [582](https://gadg.fm/582) | Scrabble | Crucial Unit | Scrabble Punx | C | [link](https://www.youtube.com/watch?v=cG83QwliBac) | [link](https://open.spotify.com/track/2MvzaVGbbSg0G6e1NPGzwH) | [link](http://crucialunit.com/mp3/municipal_waste_split/06_-_Crucial_Unit_-_Scrabble_Punx.mp3) |
 | [583](https://gadg.fm/583) | Eine explosive Folge | RIKET | 1868: Sommar vid Vinterviken | B | [link](https://www.youtube.com/watch?v=5PkyR7lqmgU) | [link](https://open.spotify.com/track/46sTxXLP1coqDFIOwC6vnq) | [link](https://riketblacklion.bandcamp.com/track/1868-sommar-vid-vinterviken-2) |
 | [583](https://gadg.fm/583) | Eine explosive Folge | Alan Mair | The Devil's Porridge | B | [link](https://www.youtube.com/watch?v=-06YY7CQv1k) | [link](https://open.spotify.com/track/4I78sLX42FEYV7Wdwmqppx) | — |
-| [585](https://gadg.fm/585) | Regentin, Witwe und Diplomatin im Zentrum der Macht | Serenity | My Farewell | B | [link](https://www.youtube.com/watch?v=-fLWnh6y9-A) | [link](https://open.spotify.com/track/2TgOpXTmkxOF60jJFtHFVu) | [link](https://serenityaustria.bandcamp.com/track/my-farewell) |
+| [585](https://gadg.fm/585) | Regentin, Witwe und Diplomatin im Zentrum der Macht | Serenity | My Farewell | C | [link](https://www.youtube.com/watch?v=-fLWnh6y9-A) | [link](https://open.spotify.com/track/2TgOpXTmkxOF60jJFtHFVu) | [link](https://serenityaustria.bandcamp.com/track/my-farewell) |

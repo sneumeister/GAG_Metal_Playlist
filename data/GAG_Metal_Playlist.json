@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 19:49:03 +0100",
+  "updatedAt": "2026-12-09 20:26:56 +0100",
   "entries": [
     {
       "episodeId": 1,
@@ -5720,8 +5720,8 @@
       "songId": "serenity-my-farewell",
       "band": "Serenity",
       "songTitle": "My Farewell",
-      "matchTier": "B",
-      "justification": "Folge = Margarete von Österreich (Leben, Ehen, Regentschaft; Vorgeschichte: Waise nach Tod der Mutter Maria von Burgund 1482); Song = Maximilians Abschied von Maria von Burgund — gemeinsamer Habsburg-Burgund-Rahmen und Todesereignis der Mutter, Fokus Maximilians Trauer statt Margaretes Biographie (Tier B).",
+      "matchTier": "C",
+      "justification": "Folge = Margarete von Österreich (Leben, Ehen, Regentschaft); Song = Abschiedsballade im Maximilian-Konzeptalbum, Band-Kontext Tod Maria von Burgund — assoziative Nähe über die Mutter, ohne gemeinsamen Erzählgegenstand und ohne benannte Entities in den Lyrics (Tier C).",
       "sharedEntities": [
         "Maria von Burgund",
         "Maximilian I.",
