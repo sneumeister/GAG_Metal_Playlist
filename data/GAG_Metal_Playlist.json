@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 20:26:56 +0100",
+  "updatedAt": "2026-12-11 23:51:07 +0100",
   "entries": [
     {
       "episodeId": 1,
@@ -1904,6 +1904,27 @@
       "youtubeUrl": "https://www.youtube.com/watch?v=X4bgXH3sJ2Q",
       "bandcampUrl": null,
       "matchedAt": "2026-09-26",
+      "curatedBy": "manual",
+      "genre": "OK"
+    },
+    {
+      "episodeId": 290,
+      "episodeTitle": "Der Angriff der Leichten Brigade",
+      "episodeUrl": "https://gadg.fm/290",
+      "songId": "new-model-army-the-charge",
+      "band": "New Model Army",
+      "songTitle": "The Charge",
+      "matchTier": "C",
+      "justification": "Folge = Angriff der Leichten Brigade 1854 (Balaklawa); Song = Thatcher-Britannien der 1980er (Miners’ Strike / Linke allein gelassen), nur im Tennyson-/Valley-of-Death-Kostüm der Leichten Brigade — historische Stichwort-Metapher, kein Schlachtbericht (Tier C).",
+      "sharedEntities": [
+        "Leichte Brigade",
+        "Charge of the Light Brigade",
+        "Tennyson"
+      ],
+      "spotifyUrl": "https://open.spotify.com/track/5Zjn0zI3i2DX6dpNatEvAZ",
+      "youtubeUrl": "https://www.youtube.com/watch?v=XocNk9IjQlA",
+      "bandcampUrl": null,
+      "matchedAt": "2026-12-11",
       "curatedBy": "manual",
       "genre": "OK"
     },
