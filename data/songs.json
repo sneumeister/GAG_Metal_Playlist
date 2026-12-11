@@ -6752,6 +6752,34 @@
     ]
   },
   {
+    "id": "new-model-army-the-charge",
+    "band": "New Model Army",
+    "title": "The Charge",
+    "entities": [
+      "Charge of the Light Brigade",
+      "Leichte Brigade",
+      "Tennyson",
+      "Miners’ Strike",
+      "Thatcher-Britannien"
+    ],
+    "era": "1854 / 1980er",
+    "spotifyUrl": "https://open.spotify.com/track/5Zjn0zI3i2DX6dpNatEvAZ",
+    "youtubeUrl": "https://www.youtube.com/watch?v=XocNk9IjQlA",
+    "bandcampUrl": null,
+    "sources": [
+      {
+        "type": "lyrics",
+        "url": "https://www.newmodelarmy.org/the-music/lyrics/247-the-charge",
+        "note": "Offiziell: valley of death / 1980s / charge of this brigade"
+      },
+      {
+        "type": "band",
+        "url": "http://www.ne-ne.de/nmasongs/annotations/c.html",
+        "note": "Annotation: Tennyson Light Brigade als Vorlage"
+      }
+    ]
+  },
+  {
     "id": "nightfall-akhenaton-the-9th-pharaoh-of-the-18th-dynasty",
     "band": "Nightfall",
     "title": "Akhenaton, the 9th Pharaoh of the 18th Dynasty",
