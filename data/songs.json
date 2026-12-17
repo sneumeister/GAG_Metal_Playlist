@@ -3407,6 +3407,36 @@
     ]
   },
   {
+    "id": "farin-urlaub-racing-team-dynamit",
+    "band": "Farin Urlaub Racing Team",
+    "title": "Dynamit",
+    "entities": [
+      "Dynamit",
+      "Nitroglycerin"
+    ],
+    "era": "2014",
+    "spotifyUrl": "https://open.spotify.com/track/0gveC2FVMkmuqfZnSZ335T",
+    "youtubeUrl": "https://www.youtube.com/watch?v=hLRF0gg_8CU",
+    "bandcampUrl": null,
+    "sources": [
+      {
+        "type": "band",
+        "url": "https://open.spotify.com/track/0gveC2FVMkmuqfZnSZ335T",
+        "note": "Spotify-Track Dynamit (Album Faszination Weltraum, 2014)"
+      },
+      {
+        "type": "band",
+        "url": "https://www.youtube.com/watch?v=hLRF0gg_8CU",
+        "note": "YouTube"
+      },
+      {
+        "type": "lyrics",
+        "url": "https://www.farin-urlaub.de/songs/dynamit",
+        "note": "Offizieller Text: Architekturkritik; C3H5N3O9-Punchline"
+      }
+    ]
+  },
+  {
     "id": "feuerschwanz-malleus-maleficarum",
     "band": "Feuerschwanz",
     "title": "Malleus Maleficarum",

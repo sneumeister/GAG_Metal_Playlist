@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 21:57:35 +0100",
+  "updatedAt": "2026-12-17 19:35:48 +0100",
   "entries": [
     {
       "episodeId": 4,
@@ -1203,6 +1203,13 @@
       "songId": "ac-dc-t-n-t",
       "reason": "Folge = Nobels, Sprengöl-Unfälle und Dynamit-Patent 1867 (#583); Song = Rock-Bravado-Selbstporträt („I'm T.N.T., I'm dynamite / power load / watch me explode“), Sprengstoff nur als Metapher für Outlaw-/Sex-/Rock-Energie, kein Nobel/Erfindung/Chemie-Plot — reiner Titel-/Wortanklang (Tier X).",
       "rejectedAt": "2026-11-27",
+      "rejectedBy": "manual"
+    },
+    {
+      "episodeId": 583,
+      "songId": "farin-urlaub-racing-team-dynamit",
+      "reason": "Folge = Nobels, Sprengöl-Unfälle und Dynamit-Erfindung; Song = Punk-Architekturkritik („Dynamit – Architekturkritik, die man tatsächlich sieht“), Nitroglycerin-Formel C3H5N3O9 nur als Punchline für Gebäude-Sprengen-Metapher — kein Nobel-/Erfindungs-Erzählkern (Tier X).",
+      "rejectedAt": "2026-12-17",
       "rejectedBy": "manual"
     }
   ]
