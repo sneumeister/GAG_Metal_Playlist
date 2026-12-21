@@ -2635,6 +2635,43 @@
     ]
   },
   {
+    "id": "dritte-wahl-automatenwelt",
+    "band": "Dritte Wahl",
+    "title": "Automatenwelt",
+    "entities": [
+      "Automatenstaat",
+      "Stechuhr",
+      "Maschine",
+      "Gleichschritt"
+    ],
+    "era": "1998",
+    "spotifyUrl": "https://open.spotify.com/track/28ddt77J0OGdNr9x00Bpy8",
+    "youtubeUrl": "https://www.youtube.com/watch?v=nsMBk01BcW4",
+    "bandcampUrl": null,
+    "sources": [
+      {
+        "type": "band",
+        "url": "https://drittewahl.de/strahlen.html",
+        "note": "Album Strahlen (1998); Track Automatenwelt"
+      },
+      {
+        "type": "lyrics",
+        "url": "https://www.letras.com.br/dritte-wahl/automatenwelt",
+        "note": "Text: Automatenstaat, Stechuhr, kleine Räder, Gleichschritt — keine Gastronomie"
+      },
+      {
+        "type": "band",
+        "url": "https://open.spotify.com/track/28ddt77J0OGdNr9x00Bpy8",
+        "note": "Spotify-Track Automatenwelt (Strahlen, 1998)"
+      },
+      {
+        "type": "band",
+        "url": "https://www.youtube.com/watch?v=nsMBk01BcW4",
+        "note": "YouTube Topic: Automatenwelt"
+      }
+    ]
+  },
+  {
     "id": "echoes-of-the-moon-st-anthonys-fire",
     "band": "Echoes of the Moon",
     "title": "St. Anthony's Fire",
@@ -2658,6 +2695,42 @@
         "type": "bandcamp",
         "url": "https://echoesofthemoon.bandcamp.com/track/st-anthonys-fire",
         "note": "Bandcamp-Track"
+      }
+    ]
+  },
+  {
+    "id": "eisbrecher-automat",
+    "band": "Eisbrecher",
+    "title": "Automat",
+    "entities": [
+      "Automat",
+      "Münze",
+      "Wunschautomat"
+    ],
+    "era": "2017",
+    "spotifyUrl": "https://open.spotify.com/track/3DqkurzfEH1VK4emHih94z",
+    "youtubeUrl": "https://www.youtube.com/watch?v=CrClNnTdhs4",
+    "bandcampUrl": "https://eisbrecher.bandcamp.com/track/automat",
+    "sources": [
+      {
+        "type": "lyrics",
+        "url": "https://eiswiki.com/eisbrecher/songs/automat",
+        "note": "Albumtext Sturmfahrt: Ich bin dein Automat / Wirf eine Münze rein"
+      },
+      {
+        "type": "band",
+        "url": "https://open.spotify.com/track/3DqkurzfEH1VK4emHih94z",
+        "note": "Spotify-Track Automat (Sturmfahrt, 2017)"
+      },
+      {
+        "type": "band",
+        "url": "https://www.youtube.com/watch?v=CrClNnTdhs4",
+        "note": "YouTube Topic: Automat"
+      },
+      {
+        "type": "bandcamp",
+        "url": "https://eisbrecher.bandcamp.com/track/automat",
+        "note": "Bandcamp-Track Automat"
       }
     ]
   },
@@ -3628,6 +3701,49 @@
     ]
   },
   {
+    "id": "fraser-union-canning-salmon",
+    "band": "Fraser Union",
+    "title": "Canning Salmon",
+    "entities": [
+      "Lachskonserve",
+      "Richmond",
+      "Fraser River",
+      "Konservenarbeit",
+      "British Columbia"
+    ],
+    "era": "1985 / 2006",
+    "spotifyUrl": "https://open.spotify.com/track/6aOvecIHdPzeFKHtF5Ptla",
+    "youtubeUrl": "https://www.youtube.com/watch?v=dpQZP2mOm7c",
+    "bandcampUrl": null,
+    "sources": [
+      {
+        "type": "lyrics",
+        "url": "http://folklore.bc.ca/canning-salmon/",
+        "note": "Linda Chobotuck 1985; Fraser Union; Lohn, Lärm, Pfunddosen, Fraser"
+      },
+      {
+        "type": "secondary",
+        "url": "https://vfss.ca/2021/02/07/30-years-ago-in-the-vfss-linda-chobotuck/",
+        "note": "Chobotuck schrieb das Lied in einer Konservenfabrik in Richmond"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fraser_Union",
+        "note": "Folkgruppe Vancouver, gegründet 1983; Arbeitslieder"
+      },
+      {
+        "type": "band",
+        "url": "https://open.spotify.com/track/6aOvecIHdPzeFKHtF5Ptla",
+        "note": "Spotify: This Old World (2006), Track 6"
+      },
+      {
+        "type": "band",
+        "url": "https://www.youtube.com/watch?v=dpQZP2mOm7c",
+        "note": "YouTube Topic: Canning Salmon"
+      }
+    ]
+  },
+  {
     "id": "freddy-quinn-st-helena",
     "band": "Freddy Quinn",
     "title": "St. Helena",
@@ -4489,6 +4605,49 @@
     ]
   },
   {
+    "id": "heiko-maile-plateau-kapani-tono",
+    "band": "Heiko Maile",
+    "title": "Plateau Kapani Tono",
+    "entities": [
+      "OTRAG",
+      "Kapani Tono",
+      "Zaire",
+      "Lutz Kayser",
+      "Fly Rocket Fly"
+    ],
+    "era": "1977 / 2018",
+    "spotifyUrl": "https://open.spotify.com/track/3ywjU0NI2TFffu6Xa8CpiF",
+    "youtubeUrl": "https://www.youtube.com/watch?v=7jvuT8ySTJU",
+    "bandcampUrl": "https://bureaub.bandcamp.com/track/plateau-kapani-tono",
+    "sources": [
+      {
+        "type": "band",
+        "url": "https://open.spotify.com/track/3ywjU0NI2TFffu6Xa8CpiF",
+        "note": "Spotify: Heiko Maile, Fly Rocket Fly (Original Soundtrack), 2018-09-07, Track 7"
+      },
+      {
+        "type": "band",
+        "url": "https://bureaub.bandcamp.com/track/plateau-kapani-tono",
+        "note": "Bureau B / Bandcamp: Plateau Kapani Tono, Fly Rocket Fly OST"
+      },
+      {
+        "type": "band",
+        "url": "https://www.youtube.com/watch?v=7jvuT8ySTJU",
+        "note": "YouTube Topic: Plateau Kapani Tono, Heiko Maile"
+      },
+      {
+        "type": "secondary",
+        "url": "https://www.filmportal.de/film/fly-rocket-fly-mit-macheten-zu-den-sternen_7b927a9b834a4682a62492ede00a8908",
+        "note": "Doku OTRAG; Musik Heiko Maile"
+      },
+      {
+        "type": "secondary",
+        "url": "http://otrag.com/kapitel-3/",
+        "note": "Filmseite: Kapani Tono als OTRAG-Startbasis in Zaire"
+      }
+    ]
+  },
+  {
     "id": "hermans-hermits-no-milk-today",
     "band": "Herman's Hermits",
     "title": "No Milk Today",
@@ -4651,6 +4810,47 @@
         "type": "lyrics",
         "url": "https://rc4o.readdork.com/lyrics/humour-wrangel-2023",
         "note": "Lyrics Transcript"
+      }
+    ]
+  },
+  {
+    "id": "hummie-mann-horn-and-hardart",
+    "band": "Hummie Mann",
+    "title": "Horn and Hardart",
+    "entities": [
+      "Horn & Hardart",
+      "Automatenrestaurant",
+      "The Automat"
+    ],
+    "era": "1902–1991 / 2022",
+    "spotifyUrl": "https://open.spotify.com/track/5h3fXIVyHkcxurgGNUJ6EH",
+    "youtubeUrl": "https://www.youtube.com/watch?v=YpWsCL18QwY",
+    "bandcampUrl": null,
+    "sources": [
+      {
+        "type": "band",
+        "url": "https://open.spotify.com/track/5h3fXIVyHkcxurgGNUJ6EH",
+        "note": "Spotify: Hummie Mann, The Automat (Original Motion Picture Soundtrack), 2022-09-23, Track 4"
+      },
+      {
+        "type": "band",
+        "url": "https://www.youtube.com/watch?v=YpWsCL18QwY",
+        "note": "YouTube Topic: Horn and Hardart, Hummie Mann"
+      },
+      {
+        "type": "secondary",
+        "url": "https://filmmusicreporter.com/2022/09/21/the-automat-soundtrack-to-be-released/",
+        "note": "OST-Trackliste; Doku über Horn & Hardart; Cue Horn and Hardart"
+      },
+      {
+        "type": "secondary",
+        "url": "https://moviescoremedia.com/newsite/catalogue/the-automat-hummie-mann/",
+        "note": "Mann: Score im Jazz der Ketten-Hochphase; Instrumental"
+      },
+      {
+        "type": "secondary",
+        "url": "http://www.asliceofpieproductions.com/about",
+        "note": "Doku The Automat: 100 Jahre Horn & Hardart; Komponist Hummie Mann"
       }
     ]
   },
@@ -5004,6 +5204,81 @@
         "type": "secondary",
         "url": "https://www.loudersound.com/features/the-11-best-iron-maiden-songs-based-on-history",
         "note": "Balaclava"
+      }
+    ]
+  },
+  {
+    "id": "irving-berlin-lets-have-another-cup-of-coffee",
+    "band": "Irving Berlin",
+    "title": "Let's Have Another Cup of Coffee",
+    "entities": [
+      "Weltwirtschaftskrise",
+      "Herbert Hoover",
+      "Face the Music",
+      "1932"
+    ],
+    "era": "1932",
+    "spotifyUrl": "https://open.spotify.com/track/3I2Jrbm1NUYgQjfAFfeCmr",
+    "youtubeUrl": "https://www.youtube.com/watch?v=K8kGjrjAKt4",
+    "bandcampUrl": null,
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Let%27s_Have_Another_Cup_of_Coffee",
+        "note": "Berlin, Face the Music 1932; Hit Fred Waring; Musical-Kulisse Automat, Text ohne Restaurantnamen"
+      },
+      {
+        "type": "lyrics",
+        "url": "https://stlyrics.org/lyrics/facethemusic/letshaveanothercupocoffee.htm",
+        "note": "Text: Hoover/Rockefeller, Kaffee und Kuchen; kein Automat/Horn & Hardart/Nickel"
+      },
+      {
+        "type": "band",
+        "url": "https://open.spotify.com/track/3I2Jrbm1NUYgQjfAFfeCmr",
+        "note": "Spotify: Fred Waring & His Pennsylvanians, Remastered"
+      },
+      {
+        "type": "band",
+        "url": "https://www.youtube.com/watch?v=K8kGjrjAKt4",
+        "note": "1932 Hits Archive: Waring Victor 22936, 24.2.1932"
+      }
+    ]
+  },
+  {
+    "id": "irving-berlin-lunching-at-the-automat",
+    "band": "Irving Berlin",
+    "title": "Lunching at the Automat",
+    "entities": [
+      "Automatenrestaurant",
+      "Horn & Hardart",
+      "Weltwirtschaftskrise",
+      "Face the Music",
+      "1932"
+    ],
+    "era": "1932 / 2007",
+    "spotifyUrl": "https://open.spotify.com/track/5ZUxgOdbQXdrjKvnYvgKwD",
+    "youtubeUrl": null,
+    "bandcampUrl": null,
+    "sources": [
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Face_the_Music_(musical)",
+        "note": "Berlin, Face the Music 1932; Eröffnungsnummer Ensemble; Encores-Cast 2007"
+      },
+      {
+        "type": "lyrics",
+        "url": "https://time.com/archive/6819367/the-theatre-new-plays-in-manhattan-feb-29-1932/",
+        "note": "TIME 1932: Szene 1 verarmte Millionäre im Automat; Chor nennt Society und Swiss-on-rye"
+      },
+      {
+        "type": "secondary",
+        "url": "https://www.allmusic.com/album/face-the-music-2007-encores%21-cast-recording--mw0000478029",
+        "note": "AllMusic: Choralnummer, New York bluebloods essen nach der Depression Fast Food"
+      },
+      {
+        "type": "band",
+        "url": "https://open.spotify.com/track/5ZUxgOdbQXdrjKvnYvgKwD",
+        "note": "Spotify: Original New York Cast, Face The Music, 2007-07-03, Track 2"
       }
     ]
   },
@@ -6195,6 +6470,36 @@
         "type": "secondary",
         "url": "https://mudcat.org/thread.cfm?threadid=66407",
         "note": "Inhalt: Diphtherie Nome, Mushers/Hunde Nenana–Nome"
+      }
+    ]
+  },
+  {
+    "id": "mel-brooks-nothing-like-the-coffee-at-the-automat",
+    "band": "Mel Brooks",
+    "title": "(Nothing Like the Coffee) At the Automat",
+    "entities": [
+      "Automatenrestaurant",
+      "Horn & Hardart"
+    ],
+    "era": "1902–1991 / 2021",
+    "spotifyUrl": "https://open.spotify.com/track/4YLc7yrMgfuuuAJjEFSMWo",
+    "youtubeUrl": "https://www.youtube.com/watch?v=8vrDw1vmWo8",
+    "bandcampUrl": null,
+    "sources": [
+      {
+        "type": "band",
+        "url": "https://open.spotify.com/track/4YLc7yrMgfuuuAJjEFSMWo",
+        "note": "Spotify; Album The Automat (Original Motion Picture Soundtrack), 2022"
+      },
+      {
+        "type": "band",
+        "url": "https://www.youtube.com/watch?v=8vrDw1vmWo8",
+        "note": "Official video from The Automat"
+      },
+      {
+        "type": "lyrics",
+        "url": "https://www.youtube.com/watch?v=8vrDw1vmWo8",
+        "note": "Text: Delfin-Tülle, Nickel, Kaffee am Automat / Horn & Hardart"
       }
     ]
   },

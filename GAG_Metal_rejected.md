@@ -1,6 +1,6 @@
 # GAG Metal Rejects: Geprüfte Absagen (Stufe X)
 
-<small>**Compile-Datum:** 2026-12-17 19:35:49 +0100<br>**JSON-Status:** 2026-12-17 19:35:48 +0100</small>
+<small>**Compile-Datum:** 2026-12-21 22:03:37 +0100<br>**JSON-Status:** 2026-12-21 22:03:37 +0100</small>
 
 Original-Projekt, Hinweise und Quellen auf [github.com/sneumeister/GAG_Metal_Playlist](https://github.com/sneumeister/GAG_Metal_Playlist).
 
@@ -148,6 +148,7 @@ Thematische Treffer ohne Rock/Metal stehen in der Not-Metal-Playlist, nicht hier
 | [566](https://gadg.fm/566) | Die doppelte Ratte | 24/7 Diva Heaven | Rat Race | X | [link](https://www.youtube.com/watch?v=rx-JTgNh1j8) | — | [link](https://247divaheaven.bandcamp.com/track/rat-race) |
 | [568](https://gadg.fm/568) | Suffragetten, eine Prinzessin und das Ende des Sikh-Reichs | Mutiny | Saragarhi | X | [link](https://www.youtube.com/watch?v=1PAt_N5-BYA) | — | [link](https://mutinymetal.bandcamp.com/track/saragarhi) |
 | [569](https://gadg.fm/569) | HB08 – Die Piratin, die in den Ruhestand ging und Rheinland oder Tirol, Hauptsache Peru | Sabaton | The Last Battle | X | [link](https://www.youtube.com/watch?v=BwfJsKfCnaM) | [link](https://open.spotify.com/track/0NjHYeO88VsXEd9VEu538C) | [link](https://sabaton.bandcamp.com/track/the-last-battle-2) |
+| [570](https://gadg.fm/570) | Die Erfindung der Konservendose | Fraser Union | Canning Salmon | X | [link](https://www.youtube.com/watch?v=dpQZP2mOm7c) | [link](https://open.spotify.com/track/6aOvecIHdPzeFKHtF5Ptla) | — |
 | [570](https://gadg.fm/570) | Die Erfindung der Konservendose | Sabaton | I, Emperor | X | [link](https://www.youtube.com/watch?v=FhitH0BnDX4) | [link](https://open.spotify.com/track/3CZDkpmq245kzvCe44P2hM) | [link](https://sabaton.bandcamp.com/track/i-emperor) |
 | [570](https://gadg.fm/570) | Die Erfindung der Konservendose | Rammstein | Zick Zack | X | [link](https://www.youtube.com/watch?v=hBTNyJ33LWI) | [link](https://open.spotify.com/track/5hPxC9i9lj9pJwg7DK2MvC) | — |
 | [571](https://gadg.fm/571) | Die Katastrophe von Kamarina und die erste Flotte Roms | Stormlord | Aeneas | X | [link](https://www.youtube.com/watch?v=Ym_Hjte7W7Q) | [link](https://open.spotify.com/track/6cGJLh19BlH5SnrbypWhux) | [link](https://stormlord.bandcamp.com/album/hesperia) |
@@ -189,3 +190,6 @@ Thematische Treffer ohne Rock/Metal stehen in der Not-Metal-Playlist, nicht hier
 | [583](https://gadg.fm/583) | Eine explosive Folge | Farin Urlaub Racing Team | Dynamit | X | [link](https://www.youtube.com/watch?v=hLRF0gg_8CU) | [link](https://open.spotify.com/track/0gveC2FVMkmuqfZnSZ335T) | — |
 | [583](https://gadg.fm/583) | Eine explosive Folge | Gift of Blindness | Dynamitard | X | [link](https://www.youtube.com/watch?v=mYr8QkJjdUk) | [link](https://open.spotify.com/track/0NrI2ZUIPRb5wqbTda8wNI) | [link](https://blindsightrecords.bandcamp.com/track/dynamitard) |
 | [583](https://gadg.fm/583) | Eine explosive Folge | AC/DC | T.N.T. | X | [link](https://www.youtube.com/watch?v=CiJeSSzu9Bo) | [link](https://open.spotify.com/track/7LRMbd3LEoV5wZJvXT1Lwb) | — |
+| [586](https://gadg.fm/586) | Als Berlin elektrisch essen ging | Eisbrecher | Automat | X | [link](https://www.youtube.com/watch?v=CrClNnTdhs4) | [link](https://open.spotify.com/track/3DqkurzfEH1VK4emHih94z) | [link](https://eisbrecher.bandcamp.com/track/automat) |
+| [586](https://gadg.fm/586) | Als Berlin elektrisch essen ging | Dritte Wahl | Automatenwelt | X | [link](https://www.youtube.com/watch?v=nsMBk01BcW4) | [link](https://open.spotify.com/track/28ddt77J0OGdNr9x00Bpy8) | — |
+| [586](https://gadg.fm/586) | Als Berlin elektrisch essen ging | Irving Berlin | Let's Have Another Cup of Coffee | X | [link](https://www.youtube.com/watch?v=K8kGjrjAKt4) | [link](https://open.spotify.com/track/3I2Jrbm1NUYgQjfAFfeCmr) | — |
