@@ -1,6 +1,6 @@
 # GAG Not-Metal Playlist: thematischer Treffer, kein Rock/Metal
 
-<small>**Compile-Datum:** 2026-12-17 19:35:49 +0100<br>**JSON-Status:** 2026-12-09 20:01:30 +0100</small>
+<small>**Compile-Datum:** 2026-12-21 22:03:37 +0100<br>**JSON-Status:** 2026-12-21 21:51:08 +0100</small>
 
 Original-Projekt, Hinweise und Quellen auf [github.com/sneumeister/GAG_Metal_Playlist](https://github.com/sneumeister/GAG_Metal_Playlist).
 
@@ -64,6 +64,7 @@ Thematisch passende Paare, deren Stück **kein Rock/Metal** ist. Stufen A/B/C wi
 | [552](https://gadg.fm/552) | Gráinne Ní Mháill und die Geburt eines Mythos | The Dreadnoughts | Grace O'Malley | A | [link](https://www.youtube.com/watch?v=3uF76hF4rCU) | [link](https://open.spotify.com/track/3oPRyueX4DRrElO2Dthz5u) | [link](https://thedreadnoughts.bandcamp.com/track/grace-omalley) |
 | [552](https://gadg.fm/552) | Gráinne Ní Mháill und die Geburt eines Mythos | The Gothard Sisters | Grace O'Malley | A | [link](https://www.youtube.com/watch?v=HM-CVL2zAYw) | [link](https://open.spotify.com/track/2mbxjbXRmcBO1x6WBHF7B9) | [link](https://gothardsisters.bandcamp.com/album/mountain-rose) |
 | [552](https://gadg.fm/552) | Gráinne Ní Mháill und die Geburt eines Mythos | The Wolfe Tones | Óró sé do bheatha abhaile | A | [link](https://www.youtube.com/watch?v=ncZc7GwpVXU) | [link](https://open.spotify.com/track/0eWT1MMNqxfXWbgrVMK8oo) | — |
+| [553](https://gadg.fm/553) | Das erste private Raumfahrtunternehmen der Welt | Heiko Maile | Plateau Kapani Tono | A | [link](https://www.youtube.com/watch?v=7jvuT8ySTJU) | [link](https://open.spotify.com/track/3ywjU0NI2TFffu6Xa8CpiF) | [link](https://bureaub.bandcamp.com/track/plateau-kapani-tono) |
 | [556](https://gadg.fm/556) | Galeas per Montes | Calicanto | Galeas par montes | A | [link](https://www.youtube.com/watch?v=IZkSmVeLU28) | [link](https://open.spotify.com/track/5cyaHBJ2u0WZZFyetu2hpQ) | — |
 | [561](https://gadg.fm/561) | Priesterkönig Johannes | Animal Collective | Prester John | C | [link](https://www.youtube.com/watch?v=A5iJ9wt4paY) | [link](https://open.spotify.com/track/0VDJzLBQw9SABBURyQjDvW) | [link](https://anmlcollectve.bandcamp.com/track/prester-john) |
 | [566](https://gadg.fm/566) | Die doppelte Ratte | Black Flag | Shed Reading (Rattus Norvegicus) | A | [link](https://www.youtube.com/watch?v=aG8qdGXfTd8) | [link](https://open.spotify.com/track/0v6Ho2YM7QQ7QaaZSnLwyJ) | — |
@@ -97,3 +98,6 @@ Thematisch passende Paare, deren Stück **kein Rock/Metal** ist. Stufen A/B/C wi
 | [584](https://gadg.fm/584) | Wunderbücher | Biermösl Blosn | Das Wunder von Altötting | C | [link](https://www.youtube.com/watch?v=lROG1QkJ3sU) | [link](https://open.spotify.com/track/01sCsiYIP09gO5Ve666ROt) | — |
 | [585](https://gadg.fm/585) | Regentin, Witwe und Diplomatin im Zentrum der Macht | Fairport Convention | Duchess Anne | B | [link](https://www.youtube.com/watch?v=CcnToqiRTsc) | [link](https://open.spotify.com/track/0NnYI7HUZAoZK7JLLrqIw3) | — |
 | [585](https://gadg.fm/585) | Regentin, Witwe und Diplomatin im Zentrum der Macht | Ange | Moi le Maudit | C | [link](https://www.youtube.com/watch?v=77ff0YeDr-0) | — | — |
+| [586](https://gadg.fm/586) | Als Berlin elektrisch essen ging | Mel Brooks | (Nothing Like the Coffee) At the Automat | B | [link](https://www.youtube.com/watch?v=8vrDw1vmWo8) | [link](https://open.spotify.com/track/4YLc7yrMgfuuuAJjEFSMWo) | — |
+| [586](https://gadg.fm/586) | Als Berlin elektrisch essen ging | Hummie Mann | Horn and Hardart | B | [link](https://www.youtube.com/watch?v=YpWsCL18QwY) | [link](https://open.spotify.com/track/5h3fXIVyHkcxurgGNUJ6EH) | — |
+| [586](https://gadg.fm/586) | Als Berlin elektrisch essen ging | Irving Berlin | Lunching at the Automat | B | — | [link](https://open.spotify.com/track/5ZUxgOdbQXdrjKvnYvgKwD) | — |

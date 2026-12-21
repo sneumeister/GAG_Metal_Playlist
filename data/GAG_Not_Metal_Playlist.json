@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 20:01:30 +0100",
+  "updatedAt": "2026-12-21 21:51:08 +0100",
   "entries": [
     {
       "episodeId": 1,
@@ -738,6 +738,22 @@
       "genre": "NG"
     },
     {
+      "episodeId": 553,
+      "episodeTitle": "Das erste private Raumfahrtunternehmen der Welt",
+      "episodeUrl": "https://gadg.fm/553",
+      "songId": "heiko-maile-plateau-kapani-tono",
+      "band": "Heiko Maile",
+      "songTitle": "Plateau Kapani Tono",
+      "matchTier": "A",
+      "justification": "Folge = OTRAG, Startrampe auf dem Felsplateau Kapani Tono in Zaire und erster Testflug 1977; Song = Score-Cue Plateau Kapani Tono aus der Doku Fly Rocket Fly, benannt nach genau diesem Startort — derselbe OTRAG-Ort und Startkern, ohne Lyrics (bei Metal wäre Tier A). Genre = Elektronik / Filmscore, kein Rock/Metal (Tier X).",
+      "spotifyUrl": "https://open.spotify.com/track/3ywjU0NI2TFffu6Xa8CpiF",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7jvuT8ySTJU",
+      "bandcampUrl": "https://bureaub.bandcamp.com/track/plateau-kapani-tono",
+      "matchedAt": "2026-12-21",
+      "curatedBy": "manual",
+      "genre": "NG"
+    },
+    {
       "episodeId": 556,
       "episodeTitle": "Galeas per Montes",
       "episodeUrl": "https://gadg.fm/556",
@@ -1262,6 +1278,54 @@
       "youtubeUrl": "https://www.youtube.com/watch?v=CcnToqiRTsc",
       "bandcampUrl": null,
       "matchedAt": "2026-12-09",
+      "curatedBy": "manual",
+      "genre": "NG"
+    },
+    {
+      "episodeId": 586,
+      "episodeTitle": "Als Berlin elektrisch essen ging",
+      "episodeUrl": "https://gadg.fm/586",
+      "songId": "mel-brooks-nothing-like-the-coffee-at-the-automat",
+      "band": "Mel Brooks",
+      "songTitle": "(Nothing Like the Coffee) At the Automat",
+      "matchTier": "B",
+      "justification": "Folge = Berliner Automatenrestaurants ab 1896 und Horn-&-Hardart-Erfolg in den USA (Nickel-Kaffee aus dem Delfin-Hahn); Song = Nostalgie-Ode an genau diesen Automaten-Kaffee (Delfin-Tülle, Nickel, Hut an den Haken) — dieselbe US-Automatkultur, Fokus Erinnerung statt Erfindung/Vergleich Berlin–USA (bei Metal wäre Tier B). Genre = Musical / Showtune, kein Rock/Metal (Tier X).",
+      "spotifyUrl": "https://open.spotify.com/track/4YLc7yrMgfuuuAJjEFSMWo",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8vrDw1vmWo8",
+      "bandcampUrl": null,
+      "matchedAt": "2026-12-21",
+      "curatedBy": "manual",
+      "genre": "NG"
+    },
+    {
+      "episodeId": 586,
+      "episodeTitle": "Als Berlin elektrisch essen ging",
+      "episodeUrl": "https://gadg.fm/586",
+      "songId": "irving-berlin-lunching-at-the-automat",
+      "band": "Irving Berlin",
+      "songTitle": "Lunching at the Automat",
+      "matchTier": "B",
+      "justification": "Folge = Berliner Automatenrestaurants und Horn-&-Hardart-Erfolg in den USA inkl. Weltwirtschaftskrise; Song = Eröffnungschor Face the Music 1932, New Yorker Gesellschaft isst im Automat und wirft Münzen in die Fächer — dieselbe US-Automatkultur, Fokus Depression/Standesverlust statt Erfindung Berlin–USA (bei Metal wäre Tier B). Genre = Musical / Showtune, kein Rock/Metal (Tier X).",
+      "spotifyUrl": "https://open.spotify.com/track/5ZUxgOdbQXdrjKvnYvgKwD",
+      "youtubeUrl": null,
+      "bandcampUrl": null,
+      "matchedAt": "2026-12-21",
+      "curatedBy": "manual",
+      "genre": "NG"
+    },
+    {
+      "episodeId": 586,
+      "episodeTitle": "Als Berlin elektrisch essen ging",
+      "episodeUrl": "https://gadg.fm/586",
+      "songId": "hummie-mann-horn-and-hardart",
+      "band": "Hummie Mann",
+      "songTitle": "Horn and Hardart",
+      "matchTier": "B",
+      "justification": "Folge = Berliner Automatenrestaurants und Erfolg von Horn & Hardart in den USA; Song = Instrumental-Cue Horn and Hardart aus der Doku The Automat über genau diese Kette — dieselbe US-Firma, Fokus Kettenporträt statt Erfindung und Vergleich Berlin–USA (bei Metal wäre Tier B). Genre = Filmscore / Jazz, kein Rock/Metal (Tier X).",
+      "spotifyUrl": "https://open.spotify.com/track/5h3fXIVyHkcxurgGNUJ6EH",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YpWsCL18QwY",
+      "bandcampUrl": null,
+      "matchedAt": "2026-12-21",
       "curatedBy": "manual",
       "genre": "NG"
     }

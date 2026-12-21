@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 19:35:48 +0100",
+  "updatedAt": "2026-12-21 22:03:37 +0100",
   "entries": [
     {
       "episodeId": 4,
@@ -940,6 +940,13 @@
       "rejectedBy": "manual"
     },
     {
+      "episodeId": 570,
+      "songId": "fraser-union-canning-salmon",
+      "reason": "Folge = Appert, Haltbarmachen durch Erhitzen, zuerst Glasflaschen mit Erbsen und Bohnen, erst danach Dose; Song = Arbeitslied über Lohn, Lärm und Schicht in einer Lachskonservenfabrik 1985 — späterer Fabrikalltag, weder Hitzesterilisation noch Erfindungsgeschichte. Genre = Folk, kein Rock/Metal (Tier X).",
+      "rejectedAt": "2026-12-21",
+      "rejectedBy": "manual"
+    },
+    {
       "episodeId": 571,
       "songId": "stormlord-aeneas",
       "reason": "Folge = Flottenkatastrophe von Kamarina 255 v. Chr.; Song = Aeneas-Mythos — nur Rom, anderes Ereignis (Tier X).",
@@ -1210,6 +1217,27 @@
       "songId": "farin-urlaub-racing-team-dynamit",
       "reason": "Folge = Nobels, Sprengöl-Unfälle und Dynamit-Erfindung; Song = Punk-Architekturkritik („Dynamit – Architekturkritik, die man tatsächlich sieht“), Nitroglycerin-Formel C3H5N3O9 nur als Punchline für Gebäude-Sprengen-Metapher — kein Nobel-/Erfindungs-Erzählkern (Tier X).",
       "rejectedAt": "2026-12-17",
+      "rejectedBy": "manual"
+    },
+    {
+      "episodeId": 586,
+      "songId": "irving-berlin-lets-have-another-cup-of-coffee",
+      "reason": "Folge = Berliner Automatenrestaurants und Horn-&-Hardart-Erfolg inkl. Weltwirtschaftskrise; Song = Depressions-Mutmacher 1932 (Hoover/Rockefeller, Kaffee und Kuchen) — Kaffee/Kuchen nur Krisenbild, Restaurant allenfalls Bühnenkulisse im Musical, kein Automat-Erzählkern. Genre = Musical / Big Band, kein Rock/Metal (Tier X).",
+      "rejectedAt": "2026-12-21",
+      "rejectedBy": "manual"
+    },
+    {
+      "episodeId": 586,
+      "songId": "eisbrecher-automat",
+      "reason": "Folge = Berliner Automatenrestaurants und US-Erfolg; Song = Metapher Mensch/Beziehung als Wunschautomat („wirf eine Münze rein“) — nur Wortanklang Automat/Münze, kein Restaurant- oder Erfindungskern (Tier X).",
+      "rejectedAt": "2026-12-21",
+      "rejectedBy": "manual"
+    },
+    {
+      "episodeId": 586,
+      "songId": "dritte-wahl-automatenwelt",
+      "reason": "Folge = Automatenrestaurants; Song = Punk-Kritik am Automatenstaat (Stechuhr, Gleichschritt, Menschen als Rädchen) — nur Wortanklang Automat, kein Restaurantkern (Tier X).",
+      "rejectedAt": "2026-12-21",
       "rejectedBy": "manual"
     }
   ]
