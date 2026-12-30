@@ -2314,6 +2314,36 @@
     ]
   },
   {
+    "id": "dark-fortress-ylem",
+    "band": "Dark Fortress",
+    "title": "Ylem",
+    "entities": [
+      "Odic Force",
+      "Ylem"
+    ],
+    "era": "2010",
+    "spotifyUrl": "https://open.spotify.com/track/51jzxbh7wpLPYCgEBgXySV",
+    "youtubeUrl": "https://www.youtube.com/watch?v=dNloyxCofts",
+    "bandcampUrl": "https://centurymedia.bandcamp.com/track/ylem",
+    "sources": [
+      {
+        "type": "lyrics",
+        "url": "http://www.darklyrics.com/lyrics/darkfortress/ylem.html",
+        "note": "Virulent black odic force; Beschwörung des Weltuntergangs"
+      },
+      {
+        "type": "band",
+        "url": "https://blabbermouth.net/news/dark-fortress-ylem-video-released",
+        "note": "Morean: Zauber, der den Tod des Universums beschwört"
+      },
+      {
+        "type": "bandcamp",
+        "url": "https://centurymedia.bandcamp.com/track/ylem",
+        "note": "Ylem (Century Media, 2010), Track 1"
+      }
+    ]
+  },
+  {
     "id": "dark-moor-el-ultimo-rey",
     "band": "Dark Moor",
     "title": "El Último Rey",
@@ -2695,6 +2725,44 @@
         "type": "bandcamp",
         "url": "https://echoesofthemoon.bandcamp.com/track/st-anthonys-fire",
         "note": "Bandcamp-Track"
+      }
+    ]
+  },
+  {
+    "id": "ed-muirhead-high-girders",
+    "band": "Ed Muirhead",
+    "title": "High Girders",
+    "entities": [
+      "Tay Bridge",
+      "River Tay",
+      "Dundee",
+      "Burntisland",
+      "28. Dezember 1879"
+    ],
+    "era": "1879 / 2015",
+    "spotifyUrl": "https://open.spotify.com/track/7EfHhd1kPrLtGYmO59AUuB",
+    "youtubeUrl": "https://www.youtube.com/watch?v=iElx6b9ZtI8",
+    "bandcampUrl": "https://edmuirhead.bandcamp.com/track/high-girders",
+    "sources": [
+      {
+        "type": "band",
+        "url": "https://edmuirhead.bandcamp.com/track/high-girders",
+        "note": "Day Job; Dundee-Songwriter; Tay-Einsturz 1879, 75 Tote, High Girders"
+      },
+      {
+        "type": "lyrics",
+        "url": "https://edmuirhead.bandcamp.com/track/high-girders",
+        "note": "Late December seventy-nine; Burntisland; father and child; High girders fall"
+      },
+      {
+        "type": "band",
+        "url": "https://www.youtube.com/watch?v=iElx6b9ZtI8",
+        "note": "edmovies; Album Day Job 2015"
+      },
+      {
+        "type": "band",
+        "url": "https://open.spotify.com/track/7EfHhd1kPrLtGYmO59AUuB",
+        "note": "Spotify Day Job, Track 1, 2015-05-01, Tattie Records"
       }
     ]
   },
@@ -3895,6 +3963,40 @@
     ]
   },
   {
+    "id": "ghold-odic-force",
+    "band": "Ghold",
+    "title": "Odic Force",
+    "entities": [
+      "Odic Force"
+    ],
+    "era": "2015",
+    "spotifyUrl": "https://open.spotify.com/track/3LtfzNn5jeyoi1KNRL8oKh",
+    "youtubeUrl": "https://www.youtube.com/watch?v=KlkmKWhsG2o",
+    "bandcampUrl": "https://ghold.bandcamp.com/track/odic-force",
+    "sources": [
+      {
+        "type": "bandcamp",
+        "url": "https://ghold.bandcamp.com/track/odic-force",
+        "note": "Of Ruin (Ritual Productions, 2015), Track 5; keine Lyrics"
+      },
+      {
+        "type": "interview",
+        "url": "https://echoesanddust.com/2015/03/interview-ghold/",
+        "note": "Band: abstrakte Love-/Hate-Songs, Sozialkritik, Alltagsgerede"
+      },
+      {
+        "type": "interview",
+        "url": "https://www.loudersound.com/features/ghold-precious-mettle",
+        "note": "Antony: Lyrics aus south London nightmares"
+      },
+      {
+        "type": "secondary",
+        "url": "http://thesludgelord.blogspot.com/2015/04/ghold-of-ruin-album-review.html",
+        "note": "Titel als musikalische Wucht der Platte gelesen"
+      }
+    ]
+  },
+  {
     "id": "ghost-rats",
     "band": "Ghost",
     "title": "Rats",
@@ -3980,6 +4082,39 @@
         "type": "secondary",
         "url": "http://undergroundmusickzine.blogspot.com/2014/09/gift-of-blindness-interview.html",
         "note": "Interview: lyrische Themen Angst/Depersonalisation, kein Geschichtsplot"
+      }
+    ]
+  },
+  {
+    "id": "gloryhammer-the-epic-rage-of-furious-thunder",
+    "band": "Gloryhammer",
+    "title": "The Epic Rage of Furious Thunder",
+    "entities": [
+      "Dundee",
+      "River Tay",
+      "silv'ry Tay",
+      "William McGonagall",
+      "The Tay Bridge Disaster"
+    ],
+    "era": "2013",
+    "spotifyUrl": "https://open.spotify.com/track/6vJf1Sawth428b66kPLaWm",
+    "youtubeUrl": "https://www.youtube.com/watch?v=0EJ14yQwwI0",
+    "bandcampUrl": "https://gloryhammer.bandcamp.com/track/the-epic-rage-of-furious-thunder",
+    "sources": [
+      {
+        "type": "band",
+        "url": "https://gloryhammer.bandcamp.com/album/tales-from-the-kingdom-of-fife",
+        "note": "Track 10, Tales from the Kingdom of Fife (2013); Fantasy-Power-Metal"
+      },
+      {
+        "type": "secondary",
+        "url": "https://genius.com/Gloryhammer-the-epic-rage-of-furious-thunder-lyrics",
+        "note": "Auftakt silv'ry Tay / fateful day; Schluss McGonagall-Zitat"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/William_McGonagall",
+        "note": "Opening stanza and closing quote reference The Tay Bridge Disaster"
       }
     ]
   },
@@ -5601,6 +5736,44 @@
         "type": "secondary",
         "url": "https://www.youtube.com/watch?v=H5A72PIG9eM",
         "note": "YouTube"
+      }
+    ]
+  },
+  {
+    "id": "junge-dichter-und-denker-die-bruecke-am-tay",
+    "band": "Junge Dichter und Denker",
+    "title": "Die Brücke am Tay",
+    "entities": [
+      "Theodor Fontane",
+      "Die Brück’ am Tay",
+      "Tay Bridge",
+      "Dundee",
+      "28. Dezember 1879"
+    ],
+    "era": "1879 / 2009",
+    "spotifyUrl": "https://open.spotify.com/track/4x2u1J5NYdPQidit70x0ll",
+    "youtubeUrl": "https://www.youtube.com/watch?v=-H0H0nxLldA",
+    "bandcampUrl": null,
+    "sources": [
+      {
+        "type": "band",
+        "url": "http://jdd-musik.de/produkte/die-besten-klassischen-gedichte",
+        "note": "Track 9, Die besten klassischen Gedichte (2009); Remix der Fontane-Ballade"
+      },
+      {
+        "type": "secondary",
+        "url": "https://www.youtube.com/watch?v=-H0H0nxLldA",
+        "note": "Lyricist Theodor Fontane; Hexenauftakt, Johnie, Tand-Tand-Kehrreim"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Die_Br%C3%BCck%E2%80%99_am_Tay",
+        "note": "JDD-Vertonung der Ballade zum Tay-Unglück 1879; Projekt = Rap/Hip-Hop"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Junge_Dichter_und_Denker",
+        "note": "Genre Rap, Hip-Hop; klassische Gedichte gerappt"
       }
     ]
   },
@@ -14000,6 +14173,37 @@
         "type": "secondary",
         "url": "https://www.metalunderground.com/news/details.cfm?newsid=106577",
         "note": "Track premiere / album announcement"
+      }
+    ]
+  },
+  {
+    "id": "vanden-plas-the-ghost-xperiment",
+    "band": "Vanden Plas",
+    "title": "The Ghost Xperiment",
+    "entities": [
+      "Odic Force",
+      "Philip-Experiment",
+      "Gideon Grace"
+    ],
+    "era": "2019",
+    "spotifyUrl": "https://open.spotify.com/track/47vqXEeDDuMjyaMz0eFqUK",
+    "youtubeUrl": "https://www.youtube.com/watch?v=23BzcW8-zAY",
+    "bandcampUrl": null,
+    "sources": [
+      {
+        "type": "lyrics",
+        "url": "http://www.darklyrics.com/lyrics/vandenplas/theghostxperimentawakening.html",
+        "note": "A dangerous odic force; Geist-Perspektive"
+      },
+      {
+        "type": "interview",
+        "url": "https://www.rheinpfalz.de/lokal/pirmasens_artikel,-von-der-idee-getrieben-eine-geistergeschichte-zu-schreiben-_arid,5141221.html",
+        "note": "Kuntz: Konzept nach dem Philip-Experiment 1972, Gideon Grace"
+      },
+      {
+        "type": "band",
+        "url": "https://www.youtube.com/watch?v=23BzcW8-zAY",
+        "note": "Offizielles Video; Lyrics inkl. odic force"
       }
     ]
   },

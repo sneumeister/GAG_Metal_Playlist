@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 23:51:07 +0100",
+  "updatedAt": "2026-12-30 21:46:07 +0100",
   "entries": [
     {
       "episodeId": 1,
@@ -5752,6 +5752,28 @@
       "youtubeUrl": "https://www.youtube.com/watch?v=-fLWnh6y9-A",
       "bandcampUrl": "https://serenityaustria.bandcamp.com/track/my-farewell",
       "matchedAt": "2026-12-09",
+      "curatedBy": "manual",
+      "genre": "OK"
+    },
+    {
+      "episodeId": 588,
+      "episodeTitle": "Die Katastrophe am Tay",
+      "episodeUrl": "https://gadg.fm/588",
+      "songId": "gloryhammer-the-epic-rage-of-furious-thunder",
+      "band": "Gloryhammer",
+      "songTitle": "The Epic Rage of Furious Thunder",
+      "matchTier": "C",
+      "justification": "Folge = Einsturz der Tay-Eisenbahnbrücke 1879 bei Dundee, Ursachen, Opfer und Fontanes Ballade; Song = Fantasy-Schlacht um Dundee, eröffnet mit McGonagall-Anklang („silv'ry Tay“, „fateful day“) und schließt mit dem McGonagall-Zitat zur Bauweise — historisches Stichwort und Zitat ohne Erzählung des Brückeneinsturzes (Tier C).",
+      "sharedEntities": [
+        "Dundee",
+        "River Tay",
+        "silv'ry Tay",
+        "William McGonagall"
+      ],
+      "spotifyUrl": "https://open.spotify.com/track/6vJf1Sawth428b66kPLaWm",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0EJ14yQwwI0",
+      "bandcampUrl": "https://gloryhammer.bandcamp.com/track/the-epic-rage-of-furious-thunder",
+      "matchedAt": "2026-12-30",
       "curatedBy": "manual",
       "genre": "OK"
     }

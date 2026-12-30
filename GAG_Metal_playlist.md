@@ -1,6 +1,6 @@
 # GAG Metal Playlist: Metal-Song trifft GAG-Folge
 
-<small>**Compile-Datum:** 2026-12-21 22:03:37 +0100<br>**JSON-Status:** 2026-12-11 23:51:07 +0100</small>
+<small>**Compile-Datum:** 2026-12-30 21:58:34 +0100<br>**JSON-Status:** 2026-12-30 21:46:07 +0100</small>
 
 Original-Projekt, Hinweise und Quellen auf [github.com/sneumeister/GAG_Metal_Playlist](https://github.com/sneumeister/GAG_Metal_Playlist).
 
@@ -291,3 +291,4 @@ Geprüfte Absagen (Stufe X): [GAG_Metal_rejected.md](GAG_Metal_rejected.md)
 | [583](https://gadg.fm/583) | Eine explosive Folge | RIKET | 1868: Sommar vid Vinterviken | B | [link](https://www.youtube.com/watch?v=5PkyR7lqmgU) | [link](https://open.spotify.com/track/46sTxXLP1coqDFIOwC6vnq) | [link](https://riketblacklion.bandcamp.com/track/1868-sommar-vid-vinterviken-2) |
 | [583](https://gadg.fm/583) | Eine explosive Folge | Alan Mair | The Devil's Porridge | B | [link](https://www.youtube.com/watch?v=-06YY7CQv1k) | [link](https://open.spotify.com/track/4I78sLX42FEYV7Wdwmqppx) | — |
 | [585](https://gadg.fm/585) | Regentin, Witwe und Diplomatin im Zentrum der Macht | Serenity | My Farewell | C | [link](https://www.youtube.com/watch?v=-fLWnh6y9-A) | [link](https://open.spotify.com/track/2TgOpXTmkxOF60jJFtHFVu) | [link](https://serenityaustria.bandcamp.com/track/my-farewell) |
+| [588](https://gadg.fm/588) | Die Katastrophe am Tay | Gloryhammer | The Epic Rage of Furious Thunder | C | [link](https://www.youtube.com/watch?v=0EJ14yQwwI0) | [link](https://open.spotify.com/track/6vJf1Sawth428b66kPLaWm) | [link](https://gloryhammer.bandcamp.com/track/the-epic-rage-of-furious-thunder) |
