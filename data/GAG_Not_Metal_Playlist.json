@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 21:51:08 +0100",
+  "updatedAt": "2026-12-30 21:58:45 +0100",
   "entries": [
     {
       "episodeId": 1,
@@ -1326,6 +1326,38 @@
       "youtubeUrl": "https://www.youtube.com/watch?v=YpWsCL18QwY",
       "bandcampUrl": null,
       "matchedAt": "2026-12-21",
+      "curatedBy": "manual",
+      "genre": "NG"
+    },
+    {
+      "episodeId": 588,
+      "episodeTitle": "Die Katastrophe am Tay",
+      "episodeUrl": "https://gadg.fm/588",
+      "songId": "junge-dichter-und-denker-die-bruecke-am-tay",
+      "band": "Junge Dichter und Denker",
+      "songTitle": "Die Brücke am Tay",
+      "matchTier": "A",
+      "justification": "Folge = Einsturz der Tay-Eisenbahnbrücke 1879 bei Dundee, Ursachen, Opfer und Fontanes Ballade; Song = gerappte Fontane-Ballade derselben Unglücksnacht (Hexen, Brücknersleute, Johnie, Zug, Einsturz, „Tand, Tand“) — derselbe Kern (bei Metal wäre Tier A). Genre = Rap / Hip-Hop, kein Rock/Metal (Tier X).",
+      "spotifyUrl": "https://open.spotify.com/track/4x2u1J5NYdPQidit70x0ll",
+      "youtubeUrl": "https://www.youtube.com/watch?v=-H0H0nxLldA",
+      "bandcampUrl": null,
+      "matchedAt": "2026-12-30",
+      "curatedBy": "manual",
+      "genre": "NG"
+    },
+    {
+      "episodeId": 588,
+      "episodeTitle": "Die Katastrophe am Tay",
+      "episodeUrl": "https://gadg.fm/588",
+      "songId": "ed-muirhead-high-girders",
+      "band": "Ed Muirhead",
+      "songTitle": "High Girders",
+      "matchTier": "A",
+      "justification": "Folge = Einsturz der Tay-Eisenbahnbrücke 1879 bei Dundee, Ursachen, Opfer und Fontanes Ballade; Song = Fahrt des Nordzugs von Burntisland über den Tay im Dezembersturm 1879, Vater und Kind an Bord, bis die High Girders fallen — derselbe Unglückskern, Fokus Passagiere statt Untersuchung und Fontane (bei Metal wäre Tier A). Genre = Roots / Blues / Singer-Songwriter, kein Rock/Metal (Tier X).",
+      "spotifyUrl": "https://open.spotify.com/track/7EfHhd1kPrLtGYmO59AUuB",
+      "youtubeUrl": "https://www.youtube.com/watch?v=iElx6b9ZtI8",
+      "bandcampUrl": "https://edmuirhead.bandcamp.com/track/high-girders",
+      "matchedAt": "2026-12-30",
       "curatedBy": "manual",
       "genre": "NG"
     }

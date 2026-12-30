@@ -1,6 +1,6 @@
 # GAG Not-Metal Playlist: thematischer Treffer, kein Rock/Metal
 
-<small>**Compile-Datum:** 2026-12-21 22:03:37 +0100<br>**JSON-Status:** 2026-12-21 21:51:08 +0100</small>
+<small>**Compile-Datum:** 2026-12-30 21:58:34 +0100<br>**JSON-Status:** 2026-12-30 21:58:45 +0100</small>
 
 Original-Projekt, Hinweise und Quellen auf [github.com/sneumeister/GAG_Metal_Playlist](https://github.com/sneumeister/GAG_Metal_Playlist).
 
@@ -101,3 +101,5 @@ Thematisch passende Paare, deren Stück **kein Rock/Metal** ist. Stufen A/B/C wi
 | [586](https://gadg.fm/586) | Als Berlin elektrisch essen ging | Mel Brooks | (Nothing Like the Coffee) At the Automat | B | [link](https://www.youtube.com/watch?v=8vrDw1vmWo8) | [link](https://open.spotify.com/track/4YLc7yrMgfuuuAJjEFSMWo) | — |
 | [586](https://gadg.fm/586) | Als Berlin elektrisch essen ging | Hummie Mann | Horn and Hardart | B | [link](https://www.youtube.com/watch?v=YpWsCL18QwY) | [link](https://open.spotify.com/track/5h3fXIVyHkcxurgGNUJ6EH) | — |
 | [586](https://gadg.fm/586) | Als Berlin elektrisch essen ging | Irving Berlin | Lunching at the Automat | B | — | [link](https://open.spotify.com/track/5ZUxgOdbQXdrjKvnYvgKwD) | — |
+| [588](https://gadg.fm/588) | Die Katastrophe am Tay | Junge Dichter und Denker | Die Brücke am Tay | A | [link](https://www.youtube.com/watch?v=-H0H0nxLldA) | [link](https://open.spotify.com/track/4x2u1J5NYdPQidit70x0ll) | — |
+| [588](https://gadg.fm/588) | Die Katastrophe am Tay | Ed Muirhead | High Girders | A | [link](https://www.youtube.com/watch?v=iElx6b9ZtI8) | [link](https://open.spotify.com/track/7EfHhd1kPrLtGYmO59AUuB) | [link](https://edmuirhead.bandcamp.com/track/high-girders) |

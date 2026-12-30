@@ -1,6 +1,6 @@
 # GAG Metal Rejects: Geprüfte Absagen (Stufe X)
 
-<small>**Compile-Datum:** 2026-12-21 22:03:37 +0100<br>**JSON-Status:** 2026-12-21 22:03:37 +0100</small>
+<small>**Compile-Datum:** 2026-12-30 21:58:34 +0100<br>**JSON-Status:** 2026-12-23 15:14:16 +0100</small>
 
 Original-Projekt, Hinweise und Quellen auf [github.com/sneumeister/GAG_Metal_Playlist](https://github.com/sneumeister/GAG_Metal_Playlist).
 
@@ -193,3 +193,6 @@ Thematische Treffer ohne Rock/Metal stehen in der Not-Metal-Playlist, nicht hier
 | [586](https://gadg.fm/586) | Als Berlin elektrisch essen ging | Eisbrecher | Automat | X | [link](https://www.youtube.com/watch?v=CrClNnTdhs4) | [link](https://open.spotify.com/track/3DqkurzfEH1VK4emHih94z) | [link](https://eisbrecher.bandcamp.com/track/automat) |
 | [586](https://gadg.fm/586) | Als Berlin elektrisch essen ging | Dritte Wahl | Automatenwelt | X | [link](https://www.youtube.com/watch?v=nsMBk01BcW4) | [link](https://open.spotify.com/track/28ddt77J0OGdNr9x00Bpy8) | — |
 | [586](https://gadg.fm/586) | Als Berlin elektrisch essen ging | Irving Berlin | Let's Have Another Cup of Coffee | X | [link](https://www.youtube.com/watch?v=K8kGjrjAKt4) | [link](https://open.spotify.com/track/3I2Jrbm1NUYgQjfAFfeCmr) | — |
+| [587](https://gadg.fm/587) | Der Zauberer vom Cobenzl | Ghold | Odic Force | X | [link](https://www.youtube.com/watch?v=KlkmKWhsG2o) | [link](https://open.spotify.com/track/3LtfzNn5jeyoi1KNRL8oKh) | [link](https://ghold.bandcamp.com/track/odic-force) |
+| [587](https://gadg.fm/587) | Der Zauberer vom Cobenzl | Vanden Plas | The Ghost Xperiment | X | [link](https://www.youtube.com/watch?v=23BzcW8-zAY) | [link](https://open.spotify.com/track/47vqXEeDDuMjyaMz0eFqUK) | — |
+| [587](https://gadg.fm/587) | Der Zauberer vom Cobenzl | Dark Fortress | Ylem | X | [link](https://www.youtube.com/watch?v=dNloyxCofts) | [link](https://open.spotify.com/track/51jzxbh7wpLPYCgEBgXySV) | [link](https://centurymedia.bandcamp.com/track/ylem) |

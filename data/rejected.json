@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 22:03:37 +0100",
+  "updatedAt": "2026-12-23 15:14:16 +0100",
   "entries": [
     {
       "episodeId": 4,
@@ -1238,6 +1238,27 @@
       "songId": "dritte-wahl-automatenwelt",
       "reason": "Folge = Automatenrestaurants; Song = Punk-Kritik am Automatenstaat (Stechuhr, Gleichschritt, Menschen als Rädchen) — nur Wortanklang Automat, kein Restaurantkern (Tier X).",
       "rejectedAt": "2026-12-21",
+      "rejectedBy": "manual"
+    },
+    {
+      "episodeId": 587,
+      "songId": "ghold-odic-force",
+      "reason": "Folge = Karl von Reichenbach und die Lehre vom Od, Ruf als Zauberer vom Cobenzl; Song = Doom/Sludge-Stück „Odic Force“ ohne veröffentlichten Text, Band nennt die Lyrics abstrakte Love-/Hate-Songs und Sozialkritik — nur der Titel trifft Reichenbachs englischen Begriff für Od, prüfbarer Erzählfokus auf Person, Versuche oder Cobenzl fehlt (Tier X).",
+      "rejectedAt": "2026-12-23",
+      "rejectedBy": "manual"
+    },
+    {
+      "episodeId": 587,
+      "songId": "dark-fortress-ylem",
+      "reason": "Folge = Karl von Reichenbach und die Od-Lehre als beanspruchte Naturkraft; Song = Beschwörung des Weltuntergangs, „virulent black odic force“ als okkulte Zerstörungskraft — nur das später mystisch gewordene Stichwort, kein Reichenbach und keine Cobenzl-Versuche (Tier X).",
+      "rejectedAt": "2026-12-23",
+      "rejectedBy": "manual"
+    },
+    {
+      "episodeId": 587,
+      "songId": "vanden-plas-the-ghost-xperiment",
+      "reason": "Folge = Karl von Reichenbach und die Od-Lehre als beanspruchte Naturkraft; Song = Geist aus dem Philip-Experiment nennt sich „a dangerous odic force“ — Geistergeschichte, nur das Stichwort Od, kein Reichenbach-Kern (Tier X).",
+      "rejectedAt": "2026-12-23",
       "rejectedBy": "manual"
     }
   ]
